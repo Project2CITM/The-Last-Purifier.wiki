@@ -67,17 +67,17 @@ In the Saturday session, a QA test will be made by X members of the team and the
 
 The week before a milestone, the team must focus on the QA to do this it would be perfect if the group could stop adding assets, etc. That way, the team could test and polish without any rush.
 
- *  Vertical Slice: What do we expect to be done on this milestone ?
+ *  Vertical Slice: What do we expect to do on this milestone ?
 
      *  Due date: April 17th		
      *  Have enough content to give the player an idea of how the game is going to be.
 
- *  Alpha: What do we expect to be done on this milestone ?
+ *  Alpha: What do we expect to do on this milestone ?
 
      *  Due date: May 15th
      *  Finish the remaining content related to the game.
 
- *  Gold: What do we expect to be done on this milestone ?
+ *  Gold: What do we expect to do on this milestone ?
 
      *  Due date: June 9th
      *  Polish & testing the game.
