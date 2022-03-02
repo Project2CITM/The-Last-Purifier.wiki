@@ -11,8 +11,10 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 ### Pre-Production:
 
 For the first phase of the project development, we had the time to gather all the necessary documentation. We came up with a roguelike game idea, established it through a few meetings with the team. Then, we started cleaning the programming template that we were going to use and left it all prepared.
+
 #### Workflow:
-One meeting every Saturday to see how it’s going.
+
+ *  One meeting every Saturday to see how it’s going.
 Production:
 
 For the second & third phase of the project development, we are going to start on March 14th. During this phase, our objective is to let the player enjoy the game with the minimum, in other words, to have finished the design of the game, programmed all the main mechanics of the game, that way, it will provide a wide view of all the project. 
