@@ -15,18 +15,22 @@ For the first phase of the project development, we had the time to gather all th
 #### Workflow:
 
  *  One meeting every Saturday to see how it’s going.
-Production:
+
+### Production:
 
 For the second & third phase of the project development, we are going to start on March 14th. During this phase, our objective is to let the player enjoy the game with the minimum, in other words, to have finished the design of the game, programmed all the main mechanics of the game, that way, it will provide a wide view of all the project. 
 As for quality assurance, the QA manager and the team must start with the testing.
 
-Workflow:
-Two meetings every week
-A testing session every Saturday afternoon
+#### Workflow:
 
-Post-Production:
+ *  Two meetings every week
+ *  A testing session every Saturday afternoon
+
+### Post-Production:
+
 For the last phase of our project development, we will start on May 15th. During this stage, we will try to focus on QA to polish and fix every bug/mistake in the game.
 
-Workflow:
-Two meetings every week
-Testing session each day  
+#### Workflow:
+
+ *  Two meetings every week
+ *  Testing session each day  
