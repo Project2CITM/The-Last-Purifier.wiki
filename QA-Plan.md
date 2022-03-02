@@ -39,7 +39,7 @@ For the last phase of our project development, we will start on May 15th. During
 
 ## Tools Used
 
-### Github Issues
+### GitHub Issues
 
 The tool we will use for reporting bugs is GitHub issues. 
 The main reason is that it is very useful and easy to use and learn.
@@ -53,3 +53,33 @@ The main reason is that it is very useful and easy to use and learn.
 ![image](https://user-images.githubusercontent.com/79161178/156404204-58040c31-70e7-44b4-8116-e5b640322540.png)
 
 Optick is a super-lightweight C++ profiler for games. It will tell us the space (memory) or time complexity of a program, with that in mind, it will let us know how optimized our program is or where we should focus on, to upgrade the performance of the project.
+
+***
+
+## Milestones delivery protocol
+
+### Internal:
+
+We will meet every Saturday, and a build will be made every Friday, in the Saturday session a QA test will be made by X members of the team and the QA manager. This session may last from 1 to 2 hours. In these sessions, we will test all the implementations uploaded onto the project through internal or external testing. 
+
+### External:
+
+The week before a milestone, the team must focus on the QA to do this it would be perfect if the group could stop adding assets, etc. That way, the team could test and polish without any rush.
+
+ *  Vertical Slice: What do we expect to be done on this milestone ?
+
+     *  Due date: April 17th		
+     *  Have enough content to give the player an idea of how the game is going to be.
+
+ *  Alpha: What do we expect to be done on this milestone ?
+
+     *  Due date: May 15th
+     *  Finish the remaining content related to the game.
+
+ *  Gold: What do we expect to be done on this milestone ?
+
+     *  Due date: June 9th
+     *  Polish & testing the game.
+
+
+
