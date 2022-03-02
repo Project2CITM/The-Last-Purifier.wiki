@@ -99,7 +99,7 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
 ![image](https://user-images.githubusercontent.com/79161178/156417079-2dcdc998-7a73-4c67-a4e5-81b90bf7f173.png)
 
-#### Template description:
+### Template description:
 
  *  Title: a few words describing the bug.
 
@@ -116,7 +116,7 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
  *  Possible solutions: if someone has an idea of how to solve it, but doesn’t have the time to do it.
 
-#### Labels for bug reports.
+### Labels for bug reports.
 
  *  GameBreaker(GB): The bug breaks the game.
 
