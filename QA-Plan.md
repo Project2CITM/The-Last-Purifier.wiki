@@ -118,6 +118,9 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
 ### Labels for bug reports:
 
+![image](https://user-images.githubusercontent.com/79161178/156419261-ff4b5e61-b5bb-4476-b3d7-2634cb48e301.png)
+
+
  *  GameBreaker(GB): The bug breaks the game.
 
  *  Classic(CL): Something not working as intended.
