@@ -82,5 +82,59 @@ The week before a milestone, the team must focus on the QA to do this it would b
      *  Due date: June 9th
      *  Polish & testing the game.
 
+***
 
+## Bugs
+
+### Testing & Reporting Workflow
+
+![image](https://user-images.githubusercontent.com/79161178/156413475-3a142911-c1b1-487c-a86e-9ead0563ab7b.png)
+
+This workflow explains the process our group has followed when a bug is found. The first step is to check if we already solved it before, if not we define an issue through the tool GitHub issues following the bug reporting template. After defining, the issue will be assigned to a member, and when that member solves that bug, it should be tested. Once the testing is done, the tester will determine if that bug is fixed or not. If it isn't, that issue will be reopened, and we will have to try again.
+On the other hand, if the tester determines that it is fixed, the method used to fix that bug will be written on a document.
+
+We have chosen this workflow because it allows us to not commit the same mistakes with the bugs and settle them down as soon as possible.
+
+### Bug Report Template:
+
+![image](https://user-images.githubusercontent.com/79161178/156417079-2dcdc998-7a73-4c67-a4e5-81b90bf7f173.png)
+
+#### Template description:
+
+ *  Title: a few words describing the bug.
+
+ *  Bug type: 
+    *  GameBreaker
+    *  Classic: Something not working as intended
+    *  Aesthetic: Art/audio doesn’t work as it should do
+
+ *  Step by step: When the bug source is unknown, explaining the procedure is needed in order for the member fixing to recreate it.
+
+ *  Expected behaviour: what was supposed to happen in the game.
+
+ *  Bug Frequency: How many times that bug occurs during a playthrough.
+
+ *  Possible solutions: if someone has an idea of how to solve it, but doesn’t have the time to do it.
+
+#### Labels for bug reports.
+
+ *  GameBreaker(GB): The bug breaks the game.
+
+ *  Classic(CL): Something not working as intended.
+
+ *  Aesthetic(Aes): Art/audio doesn’t work as it should do.
+
+ *  Priority(Prio): The bug has priority.
+ 
+ *  Not a Priority(NPrio): The bug has no priority, so it can be left until other bugs fixed.
+
+ *  Fixing: The bug is being fixed.
+
+ *  NeedTest: The bug is theoretically fixed, but it should be tested.
+
+ *  Testing: The bug is being tested.
+
+ *  Fixed: The bug has been tested and fixed.
+
+ *  Duplicated: This issue already exists
 
