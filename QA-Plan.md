@@ -138,3 +138,24 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
  *  Duplicated: This issue already exists
 
+***
+
+## Process for Quality Assurance 
+
+### Internal QA 
+
+Like it’s said on this document, a QA test session will take place on Fridays.
+If it’s a week before a milestone, this test session could group the whole team, and it might last more than usual.
+During these sessions, every bug found will be reported in GitHub issues in the way that it is explained in the previous segments.
+After the session, the QA Manager will be the duty manager and will revise that every bug is well-defined.
+
+### External QA
+
+We will let an external person of the project test our product. The external tester will play the game differently than the team, so it will give us a bit of feedback. Meanwhile, the tester is playing, a few members of the team will have to keep an eye on the play to ensure nothing is missed, and the game is fun as intended.
+This tester would have to be sincere. Furthermore, the team must decide if the tester is a suitable person for doing the quality assurance.
+
+### External QA workflow
+
+![image](https://user-images.githubusercontent.com/79161178/156417870-9a4e6be1-7b80-466e-90f3-64b4d52a92a0.png)
+
+
