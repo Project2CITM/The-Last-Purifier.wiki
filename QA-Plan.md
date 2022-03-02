@@ -116,7 +116,7 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
  *  Possible solutions: if someone has an idea of how to solve it, but doesn’t have the time to do it.
 
-### Labels for bug reports.
+### Labels for bug reports:
 
  *  GameBreaker(GB): The bug breaks the game.
 
