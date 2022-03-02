@@ -6,9 +6,9 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 
 ***
 
-## Production Workflows
+1. ## Production Workflows
 
-### Pre-Production:
+1.1. ### Pre-Production:
 
 For the first phase of the project development, we had the time to gather all the necessary documentation. We came up with a roguelike game idea, established it through a few meetings with the team. Then, we started cleaning the programming template that we were going to use and left it all prepared.
 
@@ -16,7 +16,7 @@ For the first phase of the project development, we had the time to gather all th
 
  *  One meeting every Saturday to see how it’s going.
 
-### Production:
+1.2.### Production:
 
 For the second & third phase of the project development, we are going to start on March 14th. During this phase, our objective is to let the player enjoy the game with the minimum, in other words, to have finished the design of the game, programmed all the main mechanics of the game, that way, it will provide a wide view of all the project. 
 As for quality assurance, the QA manager and the team must start with the testing.
@@ -26,7 +26,7 @@ As for quality assurance, the QA manager and the team must start with the testin
  *  Two meetings every week
  *  A testing session every Saturday afternoon
 
-### Post-Production:
+1.3.### Post-Production:
 
 For the last phase of our project development, we will start on May 15th. During this stage, we will try to focus on QA to polish and fix every bug/mistake in the game.
 
