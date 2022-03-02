@@ -39,6 +39,8 @@ For the last phase of our project development, we will start on May 15th. During
 
 ## Tools Used
 
+### Github Issues
+
 The tool we will use for reporting bugs is GitHub issues. 
 The main reason is that it is very useful and easy to use and learn.
 
@@ -46,3 +48,8 @@ The main reason is that it is very useful and easy to use and learn.
 
  To report a bug, just press the green “New Issue” button and fill the issue template by following the bug report template.
 
+### Optick
+
+![image](https://user-images.githubusercontent.com/79161178/156404204-58040c31-70e7-44b4-8116-e5b640322540.png)
+
+Optick is a super-lightweight C++ profiler for games. It will tell us the space (memory) or time complexity of a program, with that in mind, it will let us know how optimized our program is or where we should focus on, to upgrade the performance of the project.
