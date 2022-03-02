@@ -60,7 +60,8 @@ Optick is a super-lightweight C++ profiler for games. It will tell us the space 
 
 ### Internal:
 
-We will meet every Saturday, and a build will be made every Friday, in the Saturday session a QA test will be made by X members of the team and the QA manager. This session may last from 1 to 2 hours. In these sessions, we will test all the implementations uploaded onto the project through internal or external testing. 
+We will meet every Saturday, and a build will be made every Friday. 
+In the Saturday session, a QA test will be made by X members of the team and the QA manager. This session may last from 1 to 2 hours. In these sessions, we will test all the implementations uploaded onto the project through internal or external testing. 
 
 ### External:
 
