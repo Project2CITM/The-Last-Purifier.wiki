@@ -36,3 +36,12 @@ For the last phase of our project development, we will start on May 15th. During
  *  Testing session each day  
 
 ***
+
+## Tools Used
+
+The tool we will use for reporting bugs is GitHub issues. 
+The main reason is that it is very useful and easy to use and learn.
+
+
+ To report a bug, just press the green “New Issue” button and fill the issue template by following the bug report template.
+
