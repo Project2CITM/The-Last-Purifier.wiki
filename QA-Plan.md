@@ -13,7 +13,7 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
   - [2.2 - Optick](###2.2-Optick)
 - [3. Milestones delivery protocol](##3.Milestonesdeliveryprotocol)
   - [3.1 - Internal](###3.1-Internal)
-  - [3.2 - External](### 3.2 - External)
+  - [3.2 - External](###3.2-External)
 - [4. Bugs](##4.Bugs)
   - [4.1 - Testing & Reporting Workflow](###4.1-Testing&ReportingWorkflow:)
   - [4.2 - Bug Report Template](###4.2-BugReportTemplate:)
