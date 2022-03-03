@@ -18,6 +18,7 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
   - [4.1 - Testing & Reporting Workflow](###4.1-Testing&ReportingWorkflow:)
   - [4.2 - Bug Report Template](###4.2-BugReportTemplate:)
   - [4.3 - Template description](###4.3-Templatedescription:)
+  - [4.4 - Labels for bug reports:](###4.4-Labelsforbugreports:)
 ***
 
 ## 1. Production Workflows
