@@ -4,10 +4,10 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 
 # Index
 
-- [1. Productions Workflows](##-1.-production-workflows)
-  - [1.1 - Pre-Production](###-1.1---pre-production:)
-  - [1.2 - Production](###1.2-Production:)
-  - [1.3 - Post-Production](###1.3-Post-Production:)
+- [1. Productions Workflows](#1.-production-workflows)
+  - [1.1 - Pre-Production](#-1.1-pre-production:)
+  - [1.2 - Production](#1.2-Production:)
+  - [1.3 - Post-Production](#1.3-Post-Production:)
 - [2. Tools Used](##2.ToolsUsed)
   - [2.1 - GitHub Issues](###2.1-GitHubIssues)
   - [2.2 - Optick](###2.2-Optick)
