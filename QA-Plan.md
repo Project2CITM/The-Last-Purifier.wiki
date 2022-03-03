@@ -21,6 +21,9 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
   - [4.4 - Labels for bug reports](###4.4-Labelsforbugreports:)
 - [5. Process for Quality Assurance](##5.ProcessforQualityAssurance)
   - [5.1 - Internal QA](###5.1-InternalQA)
+  - [5.2 - External QA](###5.2-ExternalQA)
+  - [5.3 - External QA workflow](###5.3-ExternalQAworkflow)
+
 ***
 
 ## 1. Production Workflows
