@@ -4,6 +4,13 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 
 # Index
 
+* [1. Productions Workflows](## 1. Production Workflows)
+  * [1.1 - Pre-Production](### 1.1 - Pre-Production:)
+  * [1.2 - Production](### 1.2 - Production:)
+  * [1.3 - Post-Production](### 1.3 - Post-Production:)
+* [2. Tools Used] (## Tools Used)
+  * [2.1 - GitHub Issues](### 2.1 GitHub Issues)
+
 ***
 
 ## 1. Production Workflows
@@ -37,9 +44,9 @@ For the last phase of our project development, we will start on May 15th. During
 
 ***
 
-## Tools Used
+## 2. Tools Used
 
-### GitHub Issues
+### 2.1 GitHub Issues
 
 The tool we will use for reporting bugs is GitHub issues. 
 The main reason is that it is very useful and easy to use and learn.
