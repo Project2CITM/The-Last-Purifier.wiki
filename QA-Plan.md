@@ -6,8 +6,8 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 
 - [1. Productions Workflows](#production-workflows)
   - 1.1 - [Pre-Production](#Pre-Production)
-  - [1.2 - Production](#1.2-Production:)
-  - [1.3 - Post-Production](#1.3-Post-Production:)
+  - 1.2 - [Production](#Production)
+  - 1.3 - [Post-Production](#Post-Production)
 - [2. Tools Used](#2.ToolsUsed)
   - [2.1 - GitHub Issues](#2.1-GitHubIssues)
   - [2.2 - Optick](#2.2-Optick)
@@ -36,7 +36,7 @@ For the first phase of the project development, we had the time to gather all th
 
  *  One meeting every Saturday to see how it’s going.
 
-### 1.2 - Production:
+### Production
 
 For the second & third phase of the project development, we are going to start on March 14th. During this phase, our objective is to let the player enjoy the game with the minimum, in other words, to have finished the design of the game, programmed all the main mechanics of the game, that way, it will provide a wide view of all the project. 
 As for quality assurance, the QA manager and the team must start with the testing.
@@ -46,7 +46,7 @@ As for quality assurance, the QA manager and the team must start with the testin
  *  Two meetings every week
  *  A testing session every Saturday afternoon
 
-### 1.3 - Post-Production:
+### Post-Production
 
 For the last phase of our project development, we will start on May 15th. During this stage, we will try to focus on QA to polish and fix every bug/mistake in the game.
 
