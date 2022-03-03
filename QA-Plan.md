@@ -4,7 +4,7 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 
 # Index
 
-- 1. [Productions Workflows](#production-workflows)
+- 1.  [Productions Workflows](#production-workflows)
   - 1.1 - [Pre-Production](#Pre-Production)
   - 1.2 - [Production](#Production)
   - 1.3 - [Post-Production](#Post-Production)
