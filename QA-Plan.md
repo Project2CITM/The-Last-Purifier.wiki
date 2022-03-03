@@ -139,7 +139,11 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
  *  Fixed: The bug has been tested and fixed.
 
- *  Duplicated: This issue already exists
+ *  Duplicated: This issue already exists.
+
+ *  Help Wanted: Extra attention is needed.
+
+ *  Documentations: The documentation of the bug need an improvement.
 
 ***
 
