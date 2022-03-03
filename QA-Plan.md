@@ -5,7 +5,7 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 # Index
 
 - [1. Productions Workflows](#-1.-production-workflows)
-  - 1.1 - [Pre-Production](#1.1-pre-production:)
+  - 1.1 - [Pre-Production](#1.1-Pre-Production:)
   - [1.2 - Production](#1.2-Production:)
   - [1.3 - Post-Production](#1.3-Post-Production:)
 - [2. Tools Used](##2.ToolsUsed)
@@ -28,7 +28,7 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 
 ## 1. Production Workflows
 
-### 1.1 - Pre-Production:
+###1.1 - Pre-Production:
 
 For the first phase of the project development, we had the time to gather all the necessary documentation. We came up with a roguelike game idea, established it through a few meetings with the team. Then, we started cleaning the programming template that we were going to use and left it all prepared.
 
