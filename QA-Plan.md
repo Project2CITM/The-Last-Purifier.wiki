@@ -9,7 +9,8 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
   - [1.2 - Production](###1.2-Production:)
   - [1.3 - Post-Production](###1.3-Post-Production:)
 - [2. Tools Used](##2.ToolsUsed)
-  - [2.1 - GitHub Issues](###2.1GitHubIssues)
+  - [2.1 - GitHub Issues](###2.1-GitHubIssues)
+  - [2.2 - Optick](###2.2-Optick)
 
 ***
 
@@ -46,7 +47,7 @@ For the last phase of our project development, we will start on May 15th. During
 
 ## 2. Tools Used
 
-### 2.1 GitHub Issues
+### 2.1 - GitHub Issues
 
 The tool we will use for reporting bugs is GitHub issues. 
 The main reason is that it is very useful and easy to use and learn.
@@ -55,7 +56,7 @@ The main reason is that it is very useful and easy to use and learn.
 
  To report a bug, just press the green “New Issue” button and fill the issue template by following the bug report template.
 
-### Optick
+### 2.2 - Optick
 
 ![image](https://user-images.githubusercontent.com/79161178/156404204-58040c31-70e7-44b4-8116-e5b640322540.png)
 
