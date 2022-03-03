@@ -11,6 +11,9 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 - [2. Tools Used](##2.ToolsUsed)
   - [2.1 - GitHub Issues](###2.1-GitHubIssues)
   - [2.2 - Optick](###2.2-Optick)
+- [3. Milestones delivery protocol](##3.Milestonesdeliveryprotocol)
+  - [3.1 - Internal](###3.1-Internal)
+  - [3.2 - External](###3.2-External)
 
 ***
 
@@ -64,14 +67,14 @@ Optick is a super-lightweight C++ profiler for games. It will tell us the space 
 
 ***
 
-## Milestones delivery protocol
+## 3. Milestones delivery protocol
 
-### Internal:
+### 3.1 - Internal:
 
 We will meet every Saturday, and a build will be made every Friday. 
 In the Saturday session, a QA test will be made by X members of the team and the QA manager. This session may last from 1 to 2 hours. In these sessions, we will test all the implementations uploaded onto the project through internal or external testing. 
 
-### External:
+### 3.2 - External:
 
 The week before a milestone, the team must focus on the QA to do this it would be perfect if the group could stop adding assets, etc. That way, the team could test and polish without any rush.
 
