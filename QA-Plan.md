@@ -14,7 +14,10 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 - [3. Milestones delivery protocol](##3.Milestonesdeliveryprotocol)
   - [3.1 - Internal](###3.1-Internal)
   - [3.2 - External](###3.2-External)
-
+- [4. Bugs](##4.Bugs)
+  - [4.1 - Testing & Reporting Workflow](###4.1-Testing&ReportingWorkflow:)
+  - [4.2 - Bug Report Template](###4.2-BugReportTemplate:)
+  - [4.3 - Template description](###4.3-Templatedescription:)
 ***
 
 ## 1. Production Workflows
@@ -95,9 +98,9 @@ The week before a milestone, the team must focus on the QA to do this it would b
 
 ***
 
-## Bugs
+## 4. Bugs
 
-### Testing & Reporting Workflow
+### 4.1 - Testing & Reporting Workflow:
 
 ![image](https://user-images.githubusercontent.com/79161178/156413475-3a142911-c1b1-487c-a86e-9ead0563ab7b.png)
 
@@ -106,11 +109,11 @@ On the other hand, if the tester determines that it is fixed, the method used to
 
 We have chosen this workflow because it allows us to not commit the same mistakes with the bugs and settle them down as soon as possible.
 
-### Bug Report Template:
+### 4.2 - Bug Report Template:
 
 ![image](https://user-images.githubusercontent.com/79161178/156417079-2dcdc998-7a73-4c67-a4e5-81b90bf7f173.png)
 
-### Template description:
+### 4.3 - Template description:
 
  *  Title: a few words describing the bug.
 
@@ -127,7 +130,7 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
  *  Possible solutions: if someone has an idea of how to solve it, but doesn’t have the time to do it.
 
-### Labels for bug reports:
+### 4.4 - Labels for bug reports:
 
 ![image](https://user-images.githubusercontent.com/79161178/156419261-ff4b5e61-b5bb-4476-b3d7-2634cb48e301.png)
 
