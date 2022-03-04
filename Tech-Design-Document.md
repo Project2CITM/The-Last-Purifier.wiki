@@ -2,30 +2,28 @@
 
 # Index
 
-### Technical goals
+- 1 -  Project Overview
+  - 1.1 - What is the game about?
+  - 1.2 - what are we looking for?
+  - 1.3 - Technical risks
+  - 1.4 - Platform
+  - 1.5 - Project wireframe
 
-### Technical risks
+- 2 - GamePlay
+  - 2.1 - Game struct
+  - 2.2 - Player controller
+  - 2.3 - Example code
 
-### Code style guidelines
+- 3 - Code Overview
+  - 3.1 - UML
+  - 3.2 - Branching
+  - 3.3 - Naming convention
+  - 3.4 - Class convention
+  - 3.5 - Function convention
+  - 3.6 - XML struct
+  - 3.7 - Performance budgets
 
-- 1 -  [Productions Workflows](#production-workflows)
-  - 1.1 - [Pre-Production](#Pre-Production)
-  - 1.2 - [Production](#Production)
-  - 1.3 - [Post-Production](#Post-Production)
-- 2 - [Tools Used](#Tools-Used)
-  - 2.1 - [GitHub Issues](#GitHub-Issues)
-  - 2.2 - [Optick](#Optick)
-- 3 - [Milestones delivery protocol](#Milestones-delivery-protocol)
-  - 3.1 - [Internal](#Internal)
-  - 3.2 - [External](#External)
-- 4 - [Bugs](#Bugs)
-  - 4.1 - [Testing & Reporting Workflow](#Testing-&-Reporting-Workflow:)
-  - 4.2 - [Bug Report Template](#Bug-Report-Template:)
-  - 4.3 - [Template description](#Template-description:)
-  - 4.4 - [Labels for bug reports](#Labels-for-bug-reports:)
-- 5 - [Process for Quality Assurance](#Process-for-Quality-Assurance)
-  - 5.1 - [Internal QA](#Internal-QA)
-  - 5.2 - [External QA](#External-QA)
-  - 5.3 - [External QA workflow](#External-QA-workflow)
+- 4 - Task List
+
 
 ***
