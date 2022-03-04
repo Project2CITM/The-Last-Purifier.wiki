@@ -1,5 +1,5 @@
-###Technical goals
+### Technical goals
 
-###Technical risks
+### Technical risks
 
-###Code style guidelines
+### Code style guidelines
