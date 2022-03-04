@@ -24,6 +24,7 @@
   - 3.7 - Performance budgets
 
 - 4 - Task List
-
+  - 4.1 - Milestone
+  - 4.2 - Time Line
 
 ***
