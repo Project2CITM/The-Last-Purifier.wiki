@@ -85,11 +85,11 @@ function: PascalCase, comments simple introduction
 
 ### Performance budgets
 
-Stable 60fps
+-Stable 60fps
 
-ram < 50mb
+-RAM < 50mb
 
-Memory < 30mb
+-Memory < 30mb
 
 ***
 
