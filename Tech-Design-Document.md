@@ -32,3 +32,5 @@
 ## Project Overview
 
 ### What is the game about?
+
+This is a 2D Roguelike, the player wakes up in a town under catacomb, and the game is about escaping from here. To do this, they have to go through the magical maze that is around the town.
