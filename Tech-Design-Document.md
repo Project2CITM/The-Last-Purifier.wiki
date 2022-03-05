@@ -43,6 +43,8 @@ This is a 2D Roguelike, the player wakes up in a town under catacomb, and the ga
 
 ### Project wireframe
 
+***
+
 ## GamePlay
 
 ### Game struct
@@ -50,6 +52,9 @@ This is a 2D Roguelike, the player wakes up in a town under catacomb, and the ga
 ### Player controller
 
 ### Example code
+
+
+***
 
 ## Code Overview
 
@@ -66,6 +71,8 @@ This is a 2D Roguelike, the player wakes up in a town under catacomb, and the ga
 ### XML struct
 
 ### Performance budgets
+
+***
 
 ## Task List
 
