@@ -2,7 +2,7 @@
 
 # Index
 - 1 -  [Project Overview](#project-overview)
-  - 1.1 - [What is the game about?](#what-is-the-game-about?)
+  - 1.1 - [What is the game about?](#What is the game about?)
   - 1.2 - What are we looking for?
   - 1.3 - Technical risks
   - 1.4 - Platform
