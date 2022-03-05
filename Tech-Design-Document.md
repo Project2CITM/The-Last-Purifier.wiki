@@ -42,3 +42,33 @@ This is a 2D Roguelike, the player wakes up in a town under catacomb, and the ga
 ### Platform
 
 ### Project wireframe
+
+## GamePlay
+
+### Game struct
+
+### Player controller
+
+### Example code
+
+## Code Overview
+
+### UML
+
+### Branching
+
+### Naming convention
+
+### Class convention
+
+### Function convention
+
+### XML struct
+
+### Performance budgets
+
+## Task List
+
+### Milestone
+
+### Time Line
