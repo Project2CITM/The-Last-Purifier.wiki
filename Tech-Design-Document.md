@@ -4,7 +4,7 @@
 
 - 1 -  Project Overview
   - 1.1 - What is the game about?
-  - 1.2 - what are we looking for?
+  - 1.2 - What are we looking for?
   - 1.3 - Technical risks
   - 1.4 - Platform
   - 1.5 - Project wireframe
@@ -34,3 +34,11 @@
 ### What is the game about?
 
 This is a 2D Roguelike, the player wakes up in a town under catacomb, and the game is about escaping from here. To do this, they have to go through the magical maze that is around the town.
+
+### What are we looking for?
+
+### Technical risks
+
+### Platform
+
+### Project wireframe
