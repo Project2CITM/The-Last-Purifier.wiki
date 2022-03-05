@@ -38,6 +38,9 @@ This is a 2D Roguelike, the player wakes up in a town under a catacomb, and the 
 
 ### Technical risks
 
+-The complexity of AI
+-Playability of random maps
+
 ### Platform
 
 Windows 10 32/64bit
@@ -68,11 +71,23 @@ Windows 10 32/64bit
 
 ### Class convention
 
+#DEFINE: UPPERCASE
+
+variable: camelCase
+
+function: PascalCase, comments simple introduction
+
 ### Function convention
 
 ### XML struct
 
 ### Performance budgets
+
+Stable 60fps
+
+ram < 50mb
+
+Memory < 30mb
 
 ***
 
