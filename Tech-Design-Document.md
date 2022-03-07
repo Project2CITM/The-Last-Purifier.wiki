@@ -40,8 +40,8 @@ This is a 2D Roguelike, the player wakes up in a town under a catacomb, and the 
 
 ### Technical risks
 
--The complexity of AI
--Playability of random maps
+The complexity of AI
+Playability of random maps
 
 ### Platform
 
@@ -85,11 +85,11 @@ function: PascalCase, comments simple introduction
 
 ### Performance budgets
 
--Stable 60fps
+Stable 60fps
 
--RAM < 50mb
+RAM < 50mb
 
--Memory < 30mb
+Memory < 30mb
 
 ***
 
