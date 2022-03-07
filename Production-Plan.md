@@ -14,7 +14,31 @@ For a production plan to work correctly, it needs to be updated to match the tea
 ***
 ## OUR PRODUCTION PLAN
 
-### Sprints
-### Production plan tracking
-### Production plan updating
 ### Tools
+From the different Kanban and Scrum free tools we chose HacknPlan, as it is specialy useful for videogame organisation.
+[hacknPlan image]
+
+### Sprints
+We will have 4 major sprints:
+
+#### Design 
+(_21/02/2022 -> 13/03/2022_)  
+In this sprint, the main objective is to set the full project, designing everything we need to start programming so the development never stops.
+
+#### Vertical Slice 
+(_13/03/2022 -> 17/04/2022_)  
+The vertical slice is the first playable demo of the game, we will do the principal mechanics and playable things.
+
+#### Alpha 
+(_17/04/2022 -> 15/05/2022_)  
+The alpha is the first full gameplay, without many details but the needed ones to play.
+
+#### Gold 
+(_15/05/2022 -> 9/06/2022_)  
+Gold is the final product, the final release. Everything needs to be playable, detailed, and bug-free.
+
+### Production plan tracking
+To track that all tasks are being done, we will have weekly meetings on Saturdays. In this meeting there will be other thinks to talk about appart from the production plan, so the task tracking needs to be fast and the workers feedback on deadlines needs to be handled after this meeting.
+
+### Production plan updating
+In order to have a correct workflow, the production plan has to be updated periodically, as all projects have risks to be longer developments because of problems during it. The main problems that cause the production plan to change are design changes and updates, bugs and errors, time managment problems and early deadlines. These things need to be handled by the task manager to talk with the design team and to change tasks from one sprint to another.
