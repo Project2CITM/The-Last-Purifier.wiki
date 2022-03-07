@@ -18,6 +18,8 @@
 
 # **Main menu**
 This menu consists of 4 main buttons, 1 link to own website, the title of the game and an illustration referent to the game.
+![image](https://drive.google.com/file/d/1DZmIoSTonuRbOhMsgRQzJA9KkeBvbT08/view?usp=sharing)
+
 
 ### Play
 This button comes into the hub of the game.
