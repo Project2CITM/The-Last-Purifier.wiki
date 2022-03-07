@@ -1,3 +1,12 @@
+# _Index_
+- 1 - [Main menu](#Main-menu)
+  - 1.1 - [Play](#Play)
+- 2 - [UI in game](#UI-in-game)
+- 3 - [Pause menu](#Pause-menu)
+- 4 - [Abilities](#Abilities)
+- 5 - [Missions](#Missions)
+- 6 - [Dialogue](#Dialogue)
+
 # **Main menu**
 This menu consists of 4 main buttons, 1 link to own website, the title of the game and an illustration referent to the game.
 
@@ -25,7 +34,7 @@ If you press tab, you display the full map.
 
 ***
 
-# Menu pause
+# Pause menu
 If you press esc when you are playing you're gonna pause the game and display the pause menu. This menu consists of 5 buttons.
 
 ### Resume
