@@ -12,7 +12,7 @@
 
 ## Game Description
 
-The Purifyer is an action-RPG roguelite game, set in a mysterious and obscure space, where souls reside after death. This purgatory has an aura of deep darkness surrounding it, and creatures that live within are cursed in different ways. There’s no color around, and the sound of nature is long gone, if ever existed. Distant screams are the only thing that disrupt the eternal silence, followed by the constant sounds of whispers and dragging chains that the wind carries. 
+The Purifier is an action-RPG rogue lite game, set in a mysterious and obscure space, where souls reside after death. This purgatory has an aura of deep darkness surrounding it, and creatures that live within are cursed in different ways. There’s no color around, and the sound of nature is long gone, if ever existed. Distant screams are the only thing that disrupt the eternal silence, followed by the constant sounds of whispers and dragging chains carried by the howling wind. 
 
 ## Game References
 
@@ -26,7 +26,7 @@ Here are our main audio references from other commercial games:
 
 # Audio Pillars
 
-To describe our main Audio Pillars, we we'll be using a short phrase followed by a descriptive paragraph. This is meant to be a guideline for every sound propose during development. Every audio inside the game should evoke one of these pillars, or all of them, to be considered adequate.
+To describe our main Audio Pillars, we'll be using a short phrase followed by a descriptive paragraph. This is meant to be a guideline for every sound propose during development. Every audio inside the game should evoke one of these pillars, or all of them, to be considered adequate.
 
 ### **Ominous Presence**
 The corridors are dark and unknown dangers can arrive from any corner. Cursed souls and creatures lurk you, and the only notice you have of them is the constant feeling of eyes looking at you. 
@@ -42,7 +42,7 @@ Hell is full of violence. The sounds of fighting are the usual, and you can’t 
 ## Music
 
 ### Style
-Our music style will reflect the three main Audio Pillars, Ominous Presence, No escape from hell and Violence. Depending on the soundtrack, we will persue a more intriguing or violent style of music. We’re looking for the feeling of tension and unsettling, and so should the music reflect.
+Our music style will reflect the three main Audio Pillars, Ominous Presence, No escape from hell and Violence. Depending on the soundtrack, we will pursue a more intriguing or violent style of music. We’re looking for the feeling of tension and unsettling, and so should the music reflect.
 
 ### Instrumentation
 Our main to-go instrumentation will be wind and string instruments, such as violins or flutes. We’ll be also using drums for the percussion. 
@@ -51,7 +51,7 @@ Our main to-go instrumentation will be wind and string instruments, such as viol
 All music will be created using digital tools or will be acquired through free copyrighted soundtracks. We have no intention of recording real instruments for the time being.
 
 ### Dynamic range
-In order to reflect our main Audio Pillars we’ll apply different volumes on our music depending on the current scenario the player is in. When we are on exploration, without any sort of combat, music volume will fade with the ambience SFX. Once we get in combat with normal enemies, volume will rise the necessary amount to create an ambience of action. Finally, when fighting a boss, music will be the main component of the sound experience, looking to embrace the moment of challenge at it’s fullest.
+In order to reflect our main Audio Pillars, we’ll apply different volumes on our music depending on the current scenario the player is in. When we are on exploration, without any sort of combat, music volume will fade with the ambience SFX. Once we get in combat with normal enemies, volume will rise the necessary amount to create an ambience of action. Finally, when fighting a boss, music will be the main component of the sound experience, looking to embrace the moment of challenge at it’s fullest.
 
 
 ## SFX
@@ -66,7 +66,7 @@ On the Hub, where our player is the safest, background sounds are still hostile 
 **Player**
 
 * Attack sound.
-* Doging/rolling
+* Dodging/rolling
 * Hit sound
 * Spells (different sound effects for different spells)
 * Walking sound
