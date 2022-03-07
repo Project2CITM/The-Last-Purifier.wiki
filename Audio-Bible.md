@@ -1,3 +1,13 @@
+# Index 
+1. [Basic Information of the game](#Basic-Information-of-the-game)
+   - [Game Description](#Game-Description)
+   - [Game References](#Game-References)
+2. [Audio Pillars](#Audio-Pillars)
+3. [Music and SFX style](#Music-and-SFX-style)
+   - [Music](#Music)
+   - [SFX](#SFX)
+4. [Technology](#Technology)
+
 # Basic Information of the game
 
 ## Game Description
