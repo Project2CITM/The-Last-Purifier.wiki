@@ -48,7 +48,7 @@ Playability of random maps
 Windows 10 32/64bit
 
 ### Project wireframe
-![image](https://user-images.githubusercontent.com/54333492/156903171-e18d50ae-51ea-4141-86e8-299b3f3ba348.png)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/mainmenu.png)
 ***
 
 ## GamePlay
