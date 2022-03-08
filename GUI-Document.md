@@ -18,6 +18,7 @@
 
 # **Main menu**
 This menu consists of 4 main buttons, 1 link to own website, the title of the game and an illustration referent to the game.
+
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/mainmenu.png)
 
 
