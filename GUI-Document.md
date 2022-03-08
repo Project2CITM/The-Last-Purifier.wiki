@@ -48,6 +48,9 @@ This button opens the website of this game.
 # UI in game
 This HUD has 3 main things, in the upper left corner you find the hp of the player, in the upper right corner you can see a part of the map of the level, in the lower center you have the abilities you can use.
 
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/HUD.png)
+
+
 If you press tab, you display the full map.
 
 ***
@@ -103,3 +106,11 @@ In this menu you will be able to read the missions you have and their rewards.
 A layout to show the dialogue of the NPC.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/dialogue.png)
+
+
+***
+
+# Work flow
+This is the scheme that we will follow.
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/workFlow.png)
