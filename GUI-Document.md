@@ -28,8 +28,14 @@ This button comes into the hub of the game.
 ### Settings
 This button displays a menu where you can adjust the music and fx volume, or you can just decide if you want to play in full screen.
 
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/Setting.png)
+
+
 ### Credtis
 This button displays a menu where you can see the developers of this game, the mentions to the author of the art and audio and some special mentions.
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/credtis.png)
+
 
 ### Quit
 This button just closes the game.
@@ -49,14 +55,25 @@ If you press tab, you display the full map.
 # Pause menu
 If you press esc when you are playing you're gonna pause the game and display the pause menu. This menu consists of 5 buttons.
 
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/Pause.png)
+
+
 ### Resume
 This button closes the pause menu and runs the game.
 
 ### Settings
 This button displays a menu where you can adjust the music and fx volume, or you can just decide if you want to play in full screen.
 
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/Setting_IG.png)
+
+
 ### Controls
 This button displays a menu where you can see the controls with keyboard and mouse or gamepad to play the game
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/controls1.png)
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/controls2.png)
+
 
 ### Give Up
 This button is used to abandon the run and takes you to the main menu.
@@ -69,12 +86,20 @@ This button just closes the game.
 # Abilities
 In this menu you can find the multiple abilities and his upgrades that you can get in return for som resources
 
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/controls2.png)
+
+
 ***
 
 # Missions
 In this menu you will be able to read the missions you have and their rewards.
 
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/misions.png)
+
+
 ***
 
 # Dialogue
 A layout to show the dialogue of the NPC.
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/dialogue.png)
