@@ -15,6 +15,7 @@
 - 4 - [Abilities](#Abilities)
 - 5 - [Missions](#Missions)
 - 6 - [Dialogue](#Dialogue)
+- 7 - [Work flow](#Work-flow)
 
 # **Main menu**
 This menu consists of 4 main buttons, 1 link to own website, the title of the game and an illustration referent to the game.
