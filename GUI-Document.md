@@ -96,7 +96,7 @@ This button just closes the game.
 # Abilities
 In this menu you can find the multiple abilities and his upgrades that you can get in return for som resources
 
-![image](https://github.com/Project2CITM/Proyecto2/blob/main/Game/Assets/Sprites/UI/controls2.png)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/abilities.png)
 
 
 ***
