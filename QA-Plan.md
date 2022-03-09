@@ -168,6 +168,16 @@ We have chosen this workflow because it allows us to not commit the same mistake
 
 ### How to prevent bugs
 
+In order to avoid the maximum number of bugs possible our team has used a few techniques:
+
+ * Testing our code regularly, test,test and test through the week to fix them more easily than if they were found in the later stages of development.
+
+ * Making commits everyday, avoid using huge commits.
+
+ * Pushing small commits of 5 to 10 changes, that way it will be easier to track down bugs and problems that might appear during development.
+
+ *  Keep the code simple.
+
 ***
 
 ## Process for Quality Assurance 
