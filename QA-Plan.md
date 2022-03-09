@@ -19,6 +19,7 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
   - 4.2 - [Bug Report Template](#Bug-Report-Template:)
   - 4.3 - [Template description](#Template-description:)
   - 4.4 - [Labels for bug reports](#Labels-for-bug-reports:)
+  - 4.5 - [How to Prevent Bugs](#How-to-prevent-bugs)
 - 5 - [Process for Quality Assurance](#Process-for-Quality-Assurance)
   - 5.1 - [Internal QA](#Internal-QA)
   - 5.2 - [External QA](#External-QA)
@@ -164,6 +165,8 @@ We have chosen this workflow because it allows us to not commit the same mistake
  *  Help Wanted: Extra attention is needed.
 
  *  Documentations: The documentation of the bug need an improvement.
+
+### How to prevent bugs
 
 ***
 
