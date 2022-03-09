@@ -16,7 +16,7 @@ For a production plan to work correctly, it needs to be updated to match the tea
 
 ### Tools
 From the different Kanban and Scrum free tools we chose HacknPlan, as it is specialy useful for videogame organisation.
-[hacknPlan image]
+![HacknPlan image couldn't load.](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/ProductionPlan/hacknplan.png)
 
 ### Sprints
 We will have 4 major sprints:
@@ -24,10 +24,12 @@ We will have 4 major sprints:
 #### Design 
 (_21/02/2022 -> 13/03/2022_)  
 In this sprint, the main objective is to set the full project, designing everything we need to start programming so the development never stops.
+![Design sprint image couldn't load.](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/ProductionPlan/sprint1.PNG)
 
 #### Vertical Slice 
 (_13/03/2022 -> 17/04/2022_)  
 The vertical slice is the first playable demo of the game, we will do the principal mechanics and playable things.
+![Vertical Slice sprint image couldn't load.](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/ProductionPlan/sprint2.PNG)
 
 #### Alpha 
 (_17/04/2022 -> 15/05/2022_)  
