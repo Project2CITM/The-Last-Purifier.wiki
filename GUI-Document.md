@@ -1,26 +1,33 @@
 # _Index_
-- 1 - [Main menu](#Main-menu)
-  - 1.1 - [Play](#Play)
-  - 1.2 - [Settings](#Settings)
-  - 1.3 - [Credits](#Credits)
-  - 1.4 - [Quit](#Quit)
-  - 1.5 - [Link](#Link)
-- 2 - [UI in game](#UI-in-game)
-- 3 - [Pause menu](#Pause-menu)
-  - 1.1 - [Resume](#Resume)
-  - 1.2 - [Settings](#Settings)
-  - 1.3 - [Controls](#Controls)
-  - 1.4 - [Give Up](#Give-Up)
-  - 1.5 - [Quit](#Quit)
-- 4 - [Abilities](#Abilities)
-- 5 - [Missions](#Missions)
-- 6 - [Dialogue](#Dialogue)
-- 7 - [Work flow](#Work-flow)
+- 1 - [Work flow](#Work-flow)
+- 2 - [Main menu](#Main-menu)
+  - 2.1 - [Play](#Play)
+  - 2.2 - [Settings](#Settings)
+  - 2.3 - [Credits](#Credits)
+  - 2.4 - [Quit](#Quit)
+  - 2.5 - [Link](#Link)
+- 3 - [UI in game](#UI-in-game)
+- 4 - [Pause menu](#Pause-menu)
+  - 4.1 - [Resume](#Resume)
+  - 4.2 - [Settings](#Settings)
+  - 4.3 - [Controls](#Controls)
+  - 4.4 - [Give Up](#Give-Up)
+  - 4.5 - [Quit](#Quit)
+- 5 - [Abilities](#Abilities)
+- 6 - [Missions](#Missions)
+- 7 - [Dialogue](#Dialogue)
+
+# Work flow
+This is the scheme that we will follow.
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/workFlow.png)
+
+***
 
 # **Main menu**
 This menu consists of 4 main buttons, 1 link to own website, the title of the game and an illustration referent to the game.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweXiKsZoEKi8LrZGCb5535ErsPHmsWI5sJG8jW3q-8MaRha5CNvaHa7dO2K3u9WSTY6wTBkdocT1IyZ2FF18AiwIaMtB0knJCv4UlJKneKTLrd3tODKNgproHKdkwk5ztoWNMSZGvkLUfB9RdY3Nxz3H42UwFuhR2pfvBvkQGbKrbM7pcGWdW7lwzyASXU9SI9Im7dp6e2pTlAbKkXpRRG6UK04-JnfNbxdFzJi2VLCuA5yE-iXZLt-6yi8pOwFTmW3P-3nC-qtK1gqZAYfYdEneALO0HvPlxA4F7lSMiEL5OTGv0DVb12ABOAsz4s1eMje4zJT-G8GhCccLgzSngLQvZ_Hze3nH0ba06SZRNu7TrpO-23mMmHZagJfT72I2JZ3W_HbG2ykk3st-SnxTyRrUTgFINRGG2zQ3UyAXY3BPGdfb71nhdepSZ7qbwt9Zod6fe_aYwkbX9XFZ9BLSamsPx_p19FJwmvVaE6IYGDQojmOPzd0pXUzEQw7nvB4ZTVerX2-jvj13uuW_3ibJkoz-YQw356YXW2mLpUXQnf_E9qKZNhYyoY4G3MAJ_3esci12HQ2PWdKsnxqR5gWOI9VsaUs1LvHjKqTkDjTu_4p-EDGl7SnCE0ZSfv7XSVdxnXM1KUMtEr0ksPBuzKlwa-N_4vklXhLjDDeaR0363AI3ssGfftG5gidESXZ52csmWbRrnz91TWQUWMcgMM45h45wFBX2O_TVJWk=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/mainmenu.png)
 
 
 ### Play
@@ -29,13 +36,13 @@ This button comes into the hub of the game.
 ### Settings
 This button displays a menu where you can adjust the music and fx volume, or you can just decide if you want to play in full screen.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweVoIki2iuc8Cl2o_PrpnPGOrxNMSTTJ-H4roydqUxe21ZQ7YWW_caaje02Ib3WUNJ_hKBwVyqUYKHhGQoiMB5BR-ZbiXGmwznAfAjTzKSLlaRHkJKnYW1x6_yIcs2OoxYoIGlHH-a2orA2y4CnknBPB6W9f7INQn1K9kYp5S1XsHh72T-3i7KnUgBTqnSICoSZ0CoqwmqwjNDLQSw-hPHOgZZ89mAXCH-2vINQKLhH3jFe_UoGFI9rE7kgfiW_-l08qxZ5lxDMd_I1gkTGRmpHmvB-YIIrXu4fPeAEcmXzRwbX7_ymBMSTIw3Abz_Xt6xeV5CcJsMgMB_YXgGj_3WS7BCCbhLKAH_t63cHAoru3oEhW2olioLnrsjPitjZt7Cy1lStBkXaQ-cp5LMmy2marMg5TntcyIVPa2mjpX0UqZdHwKPLutzrmZxUVGnKKfhgL1X0Y5K3dlwmYIikr2titIj17LCD3gm4axuiKuhhSTiFub1cWRqjBbs5htW7zyhnofFk-j14RD-wpAQp8Ly6XrQczPRRCIwPODt4Uo0e1VyGJnux13-44LrE6YS0lCjML8IOYZw5BhX2kjHYnT8mCl1HjhGdeHQM6g55Mx2MurdJ5x-DWUIU1wSvvRmVAiPca_JrUtcSdfHARw4-7i3qDfX-RVwC6UdmgjpVEacZWVv2KWfCzgPABeW549IZG-SJeBIFqc_qe9UbNr0hPPnUO3RjW-l03YjY=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/Setting.png)
 
 
 ### Credtis
 This button displays a menu where you can see the developers of this game, the mentions to the author of the art and audio and some special mentions.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweVR-B7FD6x6cWiTLTbzLcmz8WFUzSC4HwhNBsuv0EI0l-up5nLU3pPgn5eR72pzy5yNKJ8vBQOu77HmDbfW3E7SJMW2OMv-DW6z1lYErY-Wge5iW-rEFr53y92BbNhbo3A9S4RMLFt5vKjgJX0e2efMxSu9BdEqBI7pCbLye6t-ushxqbcgI3hZSztYOwb5Fq0zWFnuMYoiLY3iMTNegyl-xcTcXZElNtfKJJEFiI3l8f24B256tJNHcNjH6keGNZD4xZQwCxus8RIvj4H2nTtON6JW3RipTIGub4fuK-WNjs6K52snMbeiTcmsLAlPWf4qpTkeUP-cMS25iR3sW1dlHbhieklz6O4D9UOZb7t3yXp6sNO1m2LNZ64AZqeBEX43ebOnlKXG5z3EJ79-JTtLubDps8D4yA9TgH-VzXNOSBlk-KQwvMM0S4eihNbxgqjtBaXYK5XDQoFdGRiKtyf9N8m5ls49gRkY1Q01fca1kHbyD_sY4j5dfuANIDzv1FVYKBhbHoYO4qwhEbDcsWmFtzmdPgKNHagKDNkS9VZPCswIK2_X5cIfa3cguDtzeA6J2e0ynTbLATlx6XnXzAeZrqJPI1Mhz2ua-PNPXgsIudwTJfTTY3_jDbbBFcUXt5jEL9PUD9IvPywNjiL5XFZsqyXe-g-LHn5Q4hvGKmsZL570996dCeH2iLdAL4CvQ-SuKkj_ckdBkrP511Bz1zWBV5-BQhPGLg=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/credtis.png)
 
 
 ### Quit
@@ -49,8 +56,7 @@ This button opens the website of this game.
 # UI in game
 This HUD has 3 main things, in the upper left corner you find the hp of the player, in the upper right corner you can see a part of the map of the level, in the lower center you have the abilities you can use.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweWFAiXIk0i1RSRcLvTYYDUc1fhoQm1YT9zFT0E8gKuE4IEJOhYxdUcXVjTzOPwrAu9c1imJ1Bauzyr7SrN9tFyZNOItie4EOEeVkiDi5EzYOC3L4DSkscHepNFKZRulb4dW05CvexWiZVoLn3kyQIW8UapdEbhpSAmz7qhdZww53i5cd1x46XJvd5LzNsPKIMgbT_bCh-a20Hzb9aHKzYuTnTDIJIEi8UwSB2xX5tR7d5Iwd9sH2KG1yXRA_clM9mkkEsmvSfK-Z8zEyk_jrgT6Z73fx89RlI1PLvsS3E2ljCZGFP4rt1BKFMU3GaeCyX8NGPhLrLRelhVQ4joHnzFagp7Hmye5rdim_E660IBDRvqtUnlO1MO3wbqQQuAEeoAKJWS4pUQnAIIa60NzO-v09Jnsil8YX_PBGgZv4X-Fkfu4MafbT5VNKYOkLCwTUYIHG4jP_6yDyQvTpj4NOR_7ryTPtnPw9qOfcldFMsPma9ktPrDWqqrq4IRapkdmUKze-Z5So-ZwqgWti1o223gwKTPmGxd6zby6GF7geb6FYI3pPkUM9GD1fvmyOeNP3CxFuiuKgNNflZC8P99-Yuy3kpjLAFHL88B6FldkR0hgF4iLJ5MJJRlVb9P3-Bj9b5ekf9Mvr3cxD6KRKPFsV_EiGCgR-xYzbLRibqWMBE4gAfjiFM26CFeVl85e3GCOQ_9DmmzH4OsnIdU7gK8hlPueovHioic1jHQ=w1920-h1089)
-
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/HUD.png)
 
 If you press tab, you display the full map.
 
@@ -59,7 +65,7 @@ If you press tab, you display the full map.
 # Pause menu
 If you press esc when you are playing you're gonna pause the game and display the pause menu. This menu consists of 5 buttons.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweVzoOUCyn434yVBNmOPzskSgTqvFBZMczrjj6WRRwHaN3sPT2lsJvHev_YOrxvMrqjGZVM_naJ_5WZnaIhEQ-hKIzGK76Xfl-Wvlthl-ImTJYlr25VDVYjq3KNzAqfBsWKCFOAxHpin-Cr-PvQAdeMq_K_ThXsLhuBH8adbZhXBUVtvtx1hr_US89avAsTOWUqb103zQqPXTpOaLlXlJYyvjj6I3V2od_uknOBUs96wTRoO39yX5f8IpmEu7kNukkz8dDVSr-JSE-5IkJ9cBcIyrH_7ci9qoEIOLEUcryauff0IQwutgNCErcJUpe2bkse7OnMUEnTwSsEYSuQhAfPbnaKiv4ia1mo9o5wPT2SbpedemtbRHevuDEJYa1EkFb7xrV-6NmjZ77RYdYMN4e7bvKZRVqekBs1HGqjY-0w0xUSE_iIS4QFjeNgGuDe4mut_CciuoHPazL9tR6O9LLHKZ_rE0sG0ycj-QiXrnoV1Pg3Lmc_ZtLz1FEMDXt9nAzgYYGNYK_5NAlgPCV4E-yRE89REdaPz9G4i2GZqkOUGfZUOxNuNgMZ_BkvAo2wDSwd_wJtd5Q4H0g9T2RqqbUD2-kEMo9deDKA3RzWWY4EB-xQvlFgxB_m2hFS1n8rf0yRvA2Y9NUv7l6pi5fgSLeBLCnfrhaVR2JI_ooBZrD_lV_C4pOrQhP3ZPELoaT74SKNruLOCuNFx6rlo3Fuu_sOSmm0gk9GryQ=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/Pause.png)
 
 
 ### Resume
@@ -68,15 +74,15 @@ This button closes the pause menu and runs the game.
 ### Settings
 This button displays a menu where you can adjust the music and fx volume, or you can just decide if you want to play in full screen.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweWMFB1Hg1uH1PN1k0uKkKMICszhP1UNP87tfwCoQAgiWysF_EtAqLqpSTlZkWBQnBISWTC39IhnA5xYiQFY_bCbG7Y-0Y5zmdkH5D8iQZcCCCvlHMZf79RmTzNEbDgL82NipiwBvojM2wmWJllMm7TTwSDWW0k6gxvYVeYKKzJeSeiDbksXP1qrMIqGhAeQjRyDigsDy7KfEqpwUb4qE8RVkUhvD_-aXC9d3JtdU-eyxi12jN_bfElsad6kYrT4CVkHZBARH3DtKWimjKCZMDIbjAyDR1_Q9Out5cmS3DANuz9KjynXJFESVS1Hp5-7XnwQrUPnuliPT9bBcms1QjcsiTWyRYL01Xy3MNK94hnpk3WsalACu7VA0u2xLc78cw3qcFlOeoNkTKasLuRj3u8ByTIu9JOWazmISZacLum6Qv1opWbYfu22SYaCV9sH6ItKnO4DKjZoVSXnX5ucd9q7fFghZ2orznWKlUTtHswjtUHYbbhgKK0e40-Q4G_OK_VDTmMBHcjrUfvEniS4NzfZob_z9aR9_VJ4upiKydGf0hrtTLDCg_KXZHFc3dMbuaXx0bHvy1z9nN2-U0Fn74TASPiocu471_XDwMLa_joaeagrLwBFLgp22zBUsUAJq-dVwDCvJN725v25BLPRJSshE3-Cy7jHWgZRk6hdGHbnHMbNjwesHqSI1rXWawnKWGUleJtDeMrt7u1I0ACX4ShFQYGGGQAOaA=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/Setting_IG.png)
 
 
 ### Controls
 This button displays a menu where you can see the controls with keyboard and mouse or gamepad to play the game
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweWcoPEuwCY_8OxESjlOoQxbcfEklXgemuwVR9DXOyLuIpygqq_mMkuEwcv-yb9Rq1-tjN1uWgNPi4nqLaMMoWv-DQJMAhEcN9aOOe92SvkfLTvg8eE5PViyxF8DkJ-Q30uHYRftxhmylsC4wJ9JYo-OCXLpIZYzo3Ngx9dl6Nrrxl8zv3sbO4jVwkEBNhEozkF0OTTqxFPXI9lzIbN6OovTTUv87Rg-7IBcOuKRVhAzmkJAjOHpmL5QUCbzMBm8ja358zLduqn4mpd5vy8jct3nRD2XKXl7JWqeYkBHh8RGivLbCmnCNYn6Zirr00xaIgtf081L3tUfigSXKVV96cpwRWZqeRiMW10BDXgQeLsDLQIdp9lB9DccGPpCRU_jXOTiqU6MFCj8i0ZXThFIbuuQUocUUHryd0TsYsfQXW0Y3d8SWo2N2wYH0u88NzAC8CYBs2rzSLdc4SksK61CF39K5DKGV8ZaqgXOZIVggdgpQyC4XL1PmrwGQ6hFWZLa4NkmGaDxoDtng9KcGgpG3nqM8-vKgub6zycn2Xfc32ULLSqj8ZyFcPjhIGI2q0XwLRcs34SVZ0tYr2Ic6gV35vO5yozCnxQkjzqFzX4_Sm-rrsHp2LxF8Tb8BjeusylFUEppBuB7ih-05SZXX2vDkyBRXPFLMwWZ4bPvdVM9vu8lXrtEzhUu-4cSEaAoTKr0P23LU3-Hjo2-1hZucq5Pnv-IaYuDecbp2w=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/controls1.png)
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweWF37RqibW6OCgczmRA5_B7EjIPD0Q_robwbM7vWmM2Khtsjew_jUbQhzfG8QMjCnhq8YZFyDLQSVsrAUgZpeEbNjdYWw99YMef1hQPED5bj8jpw5EdHqF8uhEk80IG-EviUc6DOFyy87KEkSqSoNY7FmQOVnazC-Ry_i30IgBGtptXDk3Hh4e7ftD6HMJ3CuCgAhTTHfS32YEkiA4Pwao0rjZVCwzlY-2igmYrGISiGe2AaqGO7NyOUtBIkWmSV67m32cMTv82lDEqt8IjsJWgeN9SPF1wVGARPjHTnQxinUFWvARM9wRpxboXhg_pm7XmPZDLMbae16GqxHaYyyeo6-6MAWeHu23t7p9osi2WMwzCEL4ygWf2R5RSHj0Hk7lZY_cGmmXDJ836xyaXUYQVcPDYM9gGOmchc1aFcosXRTW8XFLZlhaPw9qvhzUOzkREsv3kmB4dFJJPOWONyPbVBgZM5CJPudwFyWD3revRh7cgOBfffV92MxikJAXGa0_zb7n56E4YdLDE1cvUW_rxk6ez_xJIcaX8dkLWS3Lcdx6Gqu5szZKm5VbB265oFM6C3iyLbhIrYakHGf77g5vHZm5DFckUgICC4EIDqWxHVnr2N8cHnTBHaC3cCqoEXl5KR3830Csoq0FngToXXhGbWM8sZItq-w_oOBdPMvpeES0Hr6VXzMPUbYZKFOTSpit8Y6XB6CUAWSiefiYhHgsOI9MsNRkajg=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/controls2.png)
 
 
 ### Give Up
@@ -98,7 +104,7 @@ In this menu you can find the multiple abilities and his upgrades that you can g
 # Missions
 In this menu you will be able to read the missions you have and their rewards.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweWLd5FwvKbPGv3OhdYeC98nGbWrvcy2snPUQm9m3kK0SgrH4UELwCbSZxoOsoGxZX8_OjZh8crD6dXivHhunfRjS2Y0d7FEBdy0hLSWyrqcgUY1D63SUniA2UUq9rSHLYiU-EFuRHsbZNhtBjtSqjQiMp6XzBKyUmeDiqUsXwRUe5-_l1lyKzVG85nCQPhoiDx1bbv_45c3P2Ob3q8Ri3HH6P2v8xwd-pyNgarg5yWX8uwhWkJz6YhP4-OvKajTaxUhPQ8X9sKz-1xWgLMr4UQEAUq7JdkcaPcB5-PCXz11Kncni6VMA5Duu6AlN2bvcv_l6Y-oqmi1Md6H2jrz-AreEhvZz5WBDZ-_p0nDC0beLv5Qg_FG9VvYx6AEQwkWjIODL3mFz6BxY8ykMB4UTPlJkaglRcbUL66BD8H3Ces--TnPaJpbkk8iS0aXbkHZYQMifdTUNFGl_a_RNUbBF4amlXKnZ02d63ZRcFCXNJ2D8ha1FF7UtamtOJqkhz0KfaKjkTWDMHDUnP7C_23Z5PBbcGP9oTFMb7OvurGLsJk_1wX983GFCW2tO8-pFfnq4mxabFYeyCJUQZLmKIgp7FAP3AgMfKv-wo34hEoFN-xtAoNhjZyACAZpiXO3cE6WwwnrMRcTEOXPHgiOKpRr8_PRiZsrTpHZKdmZ3X-KhwGwCZmCe-QGuwqRgbonXIw2lxO81E0xbVZrx5eukKix7e14t2Gwo147XQ=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/misions.png)
 
 
 ***
@@ -106,12 +112,4 @@ In this menu you will be able to read the missions you have and their rewards.
 # Dialogue
 A layout to show the dialogue of the NPC.
 
-![image](https://lh3.googleusercontent.com/fife/AAWUweWfbaD2JIAn4wHuQiOO_Fnj82_DgP6h0vJRtbnvAVnHLxBMLzY93EVQQbYtyGSP_LOpY6M-19AuqkS-I7XgbgPlD8yGcXSkhzsZJMbW_GvpXjssamilmLospw0db1yHsKQwbsH6GcX2p0kpFJNkoJozrqGoflnrX7qfVKIAoMQkCczggLHDNFukEUwSC0TNkVKbcInMspEB0BiRAkAW_HeAzP-ectKA_QVI49hVOoA_ci2KvGKqf8uqJj1l514crOQEe6iM2rYfaaYyBxV-WBJsA94JT1xX8NXT2B6ChXOXbpr679wyHvCfAjfqt1CqGlVigSRm_wBlFk3Vuhte3bgBn0YqZfPRiAxJv8t7EICbiuf2lO3uqRfMORlMNjG_7aFr6hzvMwx8jCPmy44ZoW5h3iKQ_vcZ2moPTh9IeeV3nfnDTKpShzyS9xY4aq9-uGR27C0mOnLXfYc5PClAP3FXIRboVevZQnRaSzT6ZbIN-uwf7Jaar6EEu50ibgXOCgPcrkN71s_bJleLaBiTP3J5egkZ7LokLqmaftXNl8HOfaa1mh8Qw1Dgfgk0jlv5P_7IAO1Bgm_2q6qns7lc0Bp12R49gLD7ci6e2Comkn6db7yk1PdZlCrn8GlzOoqZiFT-P-LtQ6MYh85w59K3yI_lYHzLs5nHnWNaxJt1aGeh5RfNF8ZUDALhDetDtgHEGYUXdAkNxpl35rMbiac1q2wtTEgYzwKV2A=w1920-h1089)
-
-
-***
-
-# Work flow
-This is the scheme that we will follow.
-
-![image](https://lh3.googleusercontent.com/fife/AAWUweWDw4qMyRzsZSg72Xg16DKnhRqv27J_hrhbTYOD1RIGuhcq7QeVmyoWmdhprPwgqnVI5a9aToVoajsuIXnltsLfku99LdH7MsNr0e45oQY3ddUln-5S9gFlPs_7kg_UYEToqfbscnjWsUGelBwmvvQs0zVyTLZVdxcCjM0IY9L09wIKWJcVkBFwqmO6uOL9S1Q1GjhiZPVu3AnKqOMEhmsR1kuDPENAzThSM3Td1s3a5QPdtYtU5W6u__Bk__N5o3x_ewkBLwxk8gBzYHPfOI-tcEva9c9M10XkKZRXYTOMdKLyUpFA0pcZvaKqs8Iys8hTFiDATOLqHii3MBlKn2SePol9ctWFA0F_oU7m1775vrW6c2_THxw1QeHMrMbCvqAfwYRzdAnL1nwrZYsYVyxoiytic3SxkJYkbCAi5O8Q5y-sLeSKN7lQ07HkPZJAfHSAgHdbHjuHfp-7l-iLwTSwVsSjeg-VGJrsaM6ESq5zV-TloCGYjkkO_wI6cxKD9sIFkbLxdlB5lhaWwORhc_YHR8QHji3o67Luc1lIQlWKxHJtJFAVXRdToKe_XNGnrAYKkBF-5kywpc5xXLf7_P-CihSHETtE10cKCcKnQft3YhHCS4stqFdz81_T10b2DUGupIGxu84k1j2i1ZniOmVn24zIuFb-KymTJ3Iqihyzd61tRJNXwtessucZI8SSpd2su8mN8AKNv-xUQRXZNNZR9OR-2wKAtw=w1920-h1089)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/dialogue.png)
