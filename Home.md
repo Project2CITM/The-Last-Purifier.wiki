@@ -1,3 +1,40 @@
 # Black Pearl Games Project: The Purifier
 
-* Logo * 
+* Logo 
+
+***
+
+## Synopsis of The Purifier
+
+
+***
+
+# Team Members
+
+ *  Biel Rabasa
+    * Lead & Management
+    * Github Account: [bielrabasa](https://github.com/bielrabasa)
+ 
+ *  Zhida Chen
+    * Code
+    * Github Account: [Xidashuaige](https://github.com/Xidashuaige)
+ 
+ *  Roger Salas
+    * UI
+    * Github Account: [Draquian](https://github.com/Draquian)
+ 
+ *  Gerard Josep Ramón
+    * Art & Audio, Design
+    * Github Account: [kramtron](https://github.com/kramtron)
+ 
+ *  Adrià Sellarés
+    * Art & Audio
+    * Github Account: [AdriaSeSa](https://github.com/AdriaSeSa)
+ 
+ *  Robert Recordà
+    * Design
+    * Github Account: [MrIllas](https://github.com/MrIllas)
+ 
+ *  Pol Rius
+    * QA
+    * Github Account: [Loproxi](https://github.com/Loproxi)
