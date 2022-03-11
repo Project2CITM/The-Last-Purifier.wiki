@@ -48,13 +48,13 @@ Playability of random maps
 Windows 10 32/64bit
 
 ### Project wireframe
-![image](image/wiki_img/TDD/Game Struct.png)
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Project%20wireframe.png)
 ***
 
 ## GamePlay
 
 ### Game struct
-
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Game%20Struct.png)
 ### Player controller
 
 ### Example code
