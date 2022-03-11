@@ -43,10 +43,20 @@
 
 # Index
 
- * [Game Design Document](https://github.com/Project2CITM/Proyecto2/wiki/Game-Design-Document)
- * [GUI Document](https://github.com/Project2CITM/Proyecto2/wiki/GUI-Document)
- * [Audio Bible](https://github.com/Project2CITM/Proyecto2/wiki/Audio-Bible)
  * [Art Bible(Falta link)]()
+
+ * [Audio Bible](https://github.com/Project2CITM/Proyecto2/wiki/Audio-Bible)
+
+ * [Game Design Document](https://github.com/Project2CITM/Proyecto2/wiki/Game-Design-Document)
+
+ * [GUI Document](https://github.com/Project2CITM/Proyecto2/wiki/GUI-Document)
+ 
  * [Production Plan](https://github.com/Project2CITM/Proyecto2/wiki/Production-Plan)
- * [Tech Design Document](https://github.com/Project2CITM/Proyecto2/wiki/Tech-Design-Document)
+
  * [QA Plan](https://github.com/Project2CITM/Proyecto2/wiki/QA-Plan)
+
+ * [Tech Design Document](https://github.com/Project2CITM/Proyecto2/wiki/Tech-Design-Document)
+
+***
+
+
