@@ -61,4 +61,6 @@
 
 # License
 
+![image](https://user-images.githubusercontent.com/79161178/157861062-2fc715b9-749b-4076-a0a7-40836d2573c6.png)
+
 Check out the full license clicking [here](https://raw.githubusercontent.com/Project2CITM/Proyecto2/main/LICENSE).
