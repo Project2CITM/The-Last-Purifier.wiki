@@ -38,3 +38,15 @@
  *  Pol Rius
     * QA
     * Github Account: [Loproxi](https://github.com/Loproxi)
+
+***
+
+# Index
+
+ * [Game Design Document](https://github.com/Project2CITM/Proyecto2/wiki/Game-Design-Document)
+ * [GUI Document](https://github.com/Project2CITM/Proyecto2/wiki/GUI-Document)
+ * [Audio Bible](https://github.com/Project2CITM/Proyecto2/wiki/Audio-Bible)
+ * [Art Bible(Falta link)]()
+ * [Production Plan](https://github.com/Project2CITM/Proyecto2/wiki/Production-Plan)
+ * [Tech Design Document](https://github.com/Project2CITM/Proyecto2/wiki/Tech-Design-Document)
+ * [QA Plan](https://github.com/Project2CITM/Proyecto2/wiki/QA-Plan)
