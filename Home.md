@@ -61,3 +61,4 @@
 
 # License
 
+Check out the full license clicking [here](https://raw.githubusercontent.com/Project2CITM/Proyecto2/main/LICENSE).
