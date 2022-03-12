@@ -1,1 +1,34 @@
 Hola
+
+# Technical Guidelines
+
+In this section will be stated which are the rules and production of our art for the members of the team.
+
+EXPORTING:
+
+All the art assets that are going to be used on this project have to be exported in .png image format.
+And for other purposes, any other format can be used such as .jpg, etc. It depends on which one is the most suitable for 
+the web to which it is intended to be used on.
+
+TOOLS: 
+ 
+A list of the software used for the development of the art assets:
+
+* Photoshop:
+
+Mainly used on the production of Moodboards, Schemes.
+
+![image](https://user-images.githubusercontent.com/79161178/158026735-62e38c18-defb-4662-9c12-00d0c323ae44.png)
+
+* Aseprite:
+
+Aseprite has been principally used for making or modifying sprites.
+  
+![image](https://user-images.githubusercontent.com/79161178/158026759-cdce5344-256b-4d9e-890b-f9a1c17fc42d.png)
+
+* Tiled:
+
+![image](https://user-images.githubusercontent.com/79161178/158026786-57871df5-f444-49a0-bfb8-ba3001758c95.png)
+
+
+***
