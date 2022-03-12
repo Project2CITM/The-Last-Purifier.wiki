@@ -65,7 +65,13 @@ Windows 10 32/64bit
 ## Code Overview
 
 ### UML
+We have 4 important classes in the project to make the development process easier and smoother:
+ - 1 Module:
 
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Modules.png)
+ - 2 GameObject:
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/GameObject.png)
 ### Branching
 
 ### Naming convention
