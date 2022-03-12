@@ -294,7 +294,7 @@ The Ghoul attacks the player when this one is located in a distance of 1 tile or
 |Revenant|Purified Sword|1|15%|
 |Revenant|Purification Slash|1|15%|
 |Revenant|NOTHING||70%|
-|
+|||||
 |Sage|Fotieros|1|10%|
 |Sage|Tychaia|1|10%|
 |Sage|NOTHING||80%|
@@ -334,7 +334,7 @@ The cultist attack are fireballs that only collide with the player and the terra
 |Revenant|Purified Sword|1|10%|
 |Revenant|Purification Slash|1|10%|
 |Revenant|NOTHING||80%|
-|
+|||||
 |Sage|Fotieros|1|15%|
 |Sage|Tychaia|1|15%|
 |Sage|NOTHING||70%|
@@ -371,7 +371,7 @@ The explosion of this creature deals damage also to other enemies. The damage of
 |Revenant|Flame Cape|1|15%|
 |Revenant|Soul Shield|1|15%|
 |Revenant|NOTHING||70%|
-|
+|||||
 |Sage|Egeiro|1|15%|
 |Sage|Pneuma|1|15%|
 |Sage|NOTHING||70%|
