@@ -25,20 +25,20 @@
       - [Minions](#Minions)
         - [Ghoul](#Ghoul)
         - [Cultist](#Cultist)
-        - [Placeholder03](#Cultist)
+        - [Kaboom](#Kaboom)
         - [Placeholder04](#Cultist)
         - [Placeholder05](#Cultist)
         - [Placeholder06](#Cultist)
         - [Placeholder07](#Cultist)
         - [Placeholder08](#Cultist)
       - [Mini-Bosses](#Mini-Bosses)
-        - [Placeholder01](#Cultist)
-        - [Placeholder02](#Cultist)
+        - [Seal Guardian](#Seal-Guardian)
+        - [Corrupted Purifier](#Corrupted-Purifier)
         - [Placeholder03](#Cultist)
         - [Placeholder04](#Cultist)
-      - [Floor Boss](#Floor-Boss)
-        - [Placeholder01](#Cultist)
-        - [Placeholder02](#Cultist)
+      - [Run Boss](#Run-Boss)
+        - [Eosphoros](#Eosphoros)
+        - [Raven](#Raven)
    2. [Friendly Folk](#Friendly-Folk)
 10. [Map Drops and Materials](#Drops-and-materials)
    1. [Types of drops](#Types-of-drops)
@@ -75,7 +75,7 @@ On arriving to the town, we see how this one is very unpleasant and morbid.
 ## Features
 
 ## Game Flow
-![Project2 gameflow diagram drawio](https://user-images.githubusercontent.com/44169046/157429406-dc83248e-6412-4e7d-ade0-e61608db4e06.png)
+![Project2 game flow diagram drawio](https://user-images.githubusercontent.com/44169046/157429406-dc83248e-6412-4e7d-ade0-e61608db4e06.png)
 [Click this link for a better view of the image](https://user-images.githubusercontent.com/44169046/157429406-dc83248e-6412-4e7d-ade0-e61608db4e06.png)
 ## Controls
 ### Keyboard
@@ -123,7 +123,6 @@ Every playable character has the following metrics and stats, the value of this 
 
 |Health|*Simple health, like any other game*|
 |-|-|
-|Soul Energy|*Soul Energy is how mana is called in this game, it’s regenerated and regained only when killing enemies or taking some power-ups/items, it is a way to prevent skill spam and push the player to a more tactical gameplay.*|
 |Shield|*The shield is a stat that is applied on top of the health. If the player has active shield, the shield will have to be depleted before the player starts losing health.*|
 |Armour|*A stat that reduces the amount of damage received by the player. 1 Armour = 0.4 Damage Reduction*|
 |Damage|*It is what reduces health and shield. This damage is only applied on basic attacks.*|
@@ -144,7 +143,6 @@ Those are the class base metrics (without any modifier). Some stats might change
 
 |Health|100|
 |-|-|
-|Soul Energy|60|
 |Shield|0|
 |Armour|20|
 |Damage|20|
@@ -156,7 +154,6 @@ Those are the class base metrics (without any modifier). Some stats might change
 
 |Health|90|
 |-|-|
-|Soul Energy|80|
 |Shield|0|
 |Armour|10|
 |Damage|10|
@@ -197,7 +194,6 @@ The skill tree is divided into sections that are only accessible if the previous
 |Deck|*Increases the size of the deck, each upgrade adds 1.*|
 |Soul gain|*Increases the amount of souls received from enemies. Each upgrade adds 1%.*|
 |Health|*Increases total health. Each upgrade increases the health 5 points.*|
-|Soul Energy(Mana)|*Increases total soul energy. Each upgrade increases the soul energy 5 points.*|
 |Armour|*Increases total armour. Each upgrade increases the armour 4 points.*|
 |Luck|*Increases the chance of getting better cards during a run. Each upgrade increases the luck 1%.*|
 |Damage|*Increases the basic attack damage. Each upgrade increases the damage 4 points.*|
@@ -232,31 +228,49 @@ All skill names and parameters are provisional.\
 
 #### Sage Skill Tree
 
+|Name|Uses|Description|Values LVL.1|Values LVL.2|Values LVL.3|Values LVL.4|
+|-|-|-|-|-|-|-|
+|Fotieros<br>(Sacred fire)|3|Deals damage to the first enemy.|*damage +20*|*damage +40*|*damage +60*||
+|Tychaia<br>(Random)|3|Create a serie of projectiles that automatically follow the enemies.|*4 projectiles<br>damage 5 each*|*6 projectiles<br>damage 8 each*|*8 projectiles<br> damage 10 each*||
+|Pneuma<br>(Breath)|2|Deals damage to all enemies in a row.<br> Area of "1w X 6h"|*damage +30*|*damage +50*|*damage +80*||
+|Ekriksi<br>(Blast)|3|Places a fire ball that explodes after a few seconds. Can be pushed by Egeiro.<br>Area of "2w X 2h".|*damage +30<br>duration of 3 sec.*|*damage +45<br>duration of 3 sec.*|*damage +60<br> duration of 3 sec.*||
+|Egeiro<br>(I raise, I project)|3|Pushes enemies from up to two tiles|*2 tiles away*|*3 tiles away*|*4 tiles away<br> Creates a wall for 4 seconds*||
+|
+|Timoria<br>(Punishment)|3|A falling fire area that deals periodic damage every second to all enemies(and the player) standing on it.<br> Area of of "2w X 2h"|*damage +4<br>duration of 6 sec.*|*damage +8<br>duration of 6 sec.*|*damage +10<br>duration of 6 sec.*||
+|Astrapi<br>(Lightening)|2|All enemies in the room get hitted by several lightening that stuns them|*damage +10<br>duration of stun 0.5 sec.<br> 1 every 1.5 sec.<br>3 times*|*damage +14<br>duration of stun 0.5sec.<br>1 every 1.5 sec.<br>3 times*|*damage +16<br>duration of stun 0.5sec.<br>1 every 1.5 sec.<br>4 times*|
+|**Soteria<br>(Salvation)**|1|A projectile that stuns the first hitted enemy. After the stun, it deals damage to the enemy, if the enemy dies, it deals damage to all enemies around it.<br>Area of "3w X 3h"|||*6 sec. of stun<br>damage +100<br>Area damage +50*|*4 sec. of stun<br>damage +100<br>Area damage +70*|
+|**Psyche<br>(Soul)**|1|Dashes backwards leaving the soul behind. All atacks are now casted from the player and the soul.|||*duration of 4 sec.*|*duration of 6 sec.*|
+
 #### Inventory
 
 ## Entities
 
 ### Enemies
 
-All enemies collide with other enemies.
+Common things along all enemies:
+The enemies in this game start following the player once this one enters the room where those enemies are located.
+Enemies collide with each other as well as with the terrain.
 
 #### Minions
 
 Minions are the common enemy that the player will encounter during a run, they are located in almost every room except the boss room.
 There is a total of 8 different minions in the game.
 
+Common things along all minions:
+Their size is similar to the player.
+They have small collision boxes adapting to its sprite.
+
 #### Ghoul
 ![Ghoul](https://user-images.githubusercontent.com/44169046/157511085-ff2f010d-6639-40be-abf5-d7e7ab99d8b2.png)\
 _Ghoul concept art_
 
 **Description**\
-This is the most basic minion of them all.
+This is the most basic minion of them all. It's a zombie like looking creature.
 
 **Stats**
 
 |Health|60|
 |-|-|
-|Soul Energy|0|
 |Shield|0|
 |Armour|0|
 |Damage|10|
@@ -274,24 +288,144 @@ The Ghoul attacks the player when this one is located in a distance of 1 tile or
 |Parameter|Amount|Percentage|
 |-|-|-|
 |Soul|10|100%|
-|Mana energy|2|100%|
 
 |Class|Item|Amount|Percentage|
 |-|-|-|-|
-|Revenant|Purified Sword|1|40%|
-|Revenant|Purification Slash|1|40%|
+|Revenant|Purified Sword|1|15%|
+|Revenant|Purification Slash|1|15%|
+|Revenant|NOTHING||70%|
 |
-|Sage||1|40%|
-|Sage||1|40%|
-|***ANY***|NOTHING||20%|
+|Sage|Fotieros|1|10%|
+|Sage|Tychaia|1|10%|
+|Sage|NOTHING||80%|
 
 #### Cultist
 
+![Cultist](https://user-images.githubusercontent.com/44169046/158012522-64f1a9ad-5515-4429-9688-bb55c1aad7b1.jpg)\
+_Cultist concept art_
+
+**Description**\
+A person completely covered by a cloak. Uses fire balls to deal damage to the player from the distance.
+
+**Stats**
+
+|Health|50|
+|-|-|
+|Shield|0|
+|Armour|0|
+|Damage|20|
+|Attack speed|0.5/sec|
+|Movement speed|3|
+
+**Movement pattern**\
+Follows the player using an A* pattern.
+
+**Attack description**\
+The cultist attack are fireballs that only collide with the player and the terrain. Needs to be 8 tiles or less to attack the player, otherwise the cultist will need to get closer to cast fireballs.
+
+**Reward table**
+
+|Parameter|Amount|Percentage|
+|-|-|-|
+|Soul|10|100%|
+
+|Class|Item|Amount|Percentage|
+|-|-|-|-|
+|Revenant|Purified Sword|1|10%|
+|Revenant|Purification Slash|1|10%|
+|Revenant|NOTHING||80%|
+|
+|Sage|Fotieros|1|15%|
+|Sage|Tychaia|1|15%|
+|Sage|NOTHING||70%|
+
+
+#### Kaboom
+![Ghoul](https://user-images.githubusercontent.com/44169046/157511085-ff2f010d-6639-40be-abf5-d7e7ab99d8b2.png)\
+_Kaboom concept art_
+
+**Description**\
+Looks similar to the Ghoul, like a zombie, but in this case it is surrounded by flames and has it's skin completely burned.
+This creature doesn't attack, only runs towards the player and when it gets closer enough it implodes dealing damage to every creature(including other enemies) around it.
+
+**Stats**
+
+|Health|40|
+|-|-|
+|Shield|0|
+|Armour|0|
+|Damage|50|
+|Attack speed|0.75/sec|
+|Movement speed|5|
+
+**Movement pattern**\
+Follows the player using an A* pattern.
+
+**Attack description**\
+Once this creature is 1 tile close to the player it will start the imploding animation that will take the attack speed time. If the player gets away before this time, the animation is cancelled and the creature keeps following the player.
+
+The explosion of this creature deals damage also to other enemies. The damage of the explosion is the its damage Stat while the time of the animation is its attack speed. The are of the explosion is "3w X 3h".
+
+|Class|Item|Amount|Percentage|
+|-|-|-|-|
+|Revenant|Flame Cape|1|15%|
+|Revenant|Soul Shield|1|15%|
+|Revenant|NOTHING||70%|
+|
+|Sage|Egeiro|1|15%|
+|Sage|Pneuma|1|15%|
+|Sage|NOTHING||70%|
+
 #### Mini-Bosses
 
-#### Floor Bosses
+Mini bosses can appear at any level of the Run and there can be more the one on a level. Some of those bosses might be guarding the entrance to the next level while some might guard a precious chest or the Seal(A safe exit of the run).
+Mini-Bosses are aimed to be easy to learn bosses that serve as way to prepare player for Run bosses. They also drop the best cards that the player can obtain.
+
+Common things along all Mini-Bosses:
+Once the player is in a fight with a mini-boss, the health of the boss is displayed as a bar on the top part of the screen.
+This bosses have 1 to 2 mechanics/attack patterns and only 1 phase.
+
+#### Seal Guardian
+
+**Description**\
+This boss is the guardian of the Seal rooms and only appears in this rooms. Defeating this boss will unlock the seal and allow the player get back to the hub for a certain amount of souls.
+
+
+**Stats**
+
+|Health|500|
+|-|-|
+|Shield|0|
+|Armour|0|
+|Damage|50|
+|Attack speed|0.5/sec|
+|Movement speed|2|
+|Collision Box size|2x2|
+
+#### Corrupted Purifier
+![Corrputed](https://user-images.githubusercontent.com/44169046/158012192-bb82b718-04a1-43a2-938c-eb12ecfd95e7.png)\
+_Corrupted Purifier concept art_
+
+**Description**\
+
+
+#### Run Bosses
+
+This type of bosses are located on the third level of the Run and they are the final fight of this one. They have much more health than a Mini-boss and they are also harder to beat.
+
+Common things along all Run Bosses:
+Once the player is in a fight with a mini-boss, the health of the boss is displayed as a bar on the top part of the screen.
+
+##### Eosphoros
+
+#### Raven
+![Raven](https://user-images.githubusercontent.com/44169046/158012800-4b5ed6ee-1005-41fc-8c9b-740affe84aad.png)\
+_Raven concept art_
 
 ### Friendly Folk
+|name|location|dialogue|
+|-|-|-|
+|NPC_01|HUB_Church|
 
 ## Map Drops and Materials
 
