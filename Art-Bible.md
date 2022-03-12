@@ -5,6 +5,8 @@
 - 2 - [Camera](#Camera)
   - 2.1 - [POV](#POV)
   - 2.2 - [Prespective](#Prespective)
+  - 2.3 - [Character Position](#Character-Position)
+  - 2.4 - [Transition](#Transition)
 
 # Technical Guidelines
 
@@ -50,6 +52,10 @@ The camera are in midle of the room and is static.
 ## Perspective
 
 The perspective is a top down where you see the player from the side.
+
+## Character Position
+
+The character is not centred to the camera.
 
 ## Transition
 
