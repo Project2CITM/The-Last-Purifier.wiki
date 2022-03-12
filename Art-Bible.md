@@ -60,3 +60,8 @@ The character is not centred to the camera.
 ## Transition
 
 The transitions is a simple face to black when you pass to the another room
+
+
+***
+
+# UI
