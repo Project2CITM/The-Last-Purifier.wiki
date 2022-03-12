@@ -16,13 +16,13 @@ A list of the software used for the development of the art assets:
 
 * Photoshop:
 
-    Mainly used on the production of Moodboards, Schemes.
+Mainly used on the production of Moodboards, Schemes.
 
 ![image](https://user-images.githubusercontent.com/79161178/158026735-62e38c18-defb-4662-9c12-00d0c323ae44.png)
 
 * Aseprite:
 
-    Aseprite has been principally used for making or modifying sprites.
+Principally used for making or modifying sprites.
   
 ![image](https://user-images.githubusercontent.com/79161178/158026759-cdce5344-256b-4d9e-890b-f9a1c17fc42d.png)
 
