@@ -4,13 +4,13 @@ Hola
 
 In this section will be stated which are the rules and production of our art for the members of the team.
 
-EXPORTING:
+## Exporting:
 
 All the art assets that are going to be used on this project have to be exported in .png image format.
 And for other purposes, any other format can be used such as .jpg, etc. It depends on which one is the most suitable for 
 the web to which it is intended to be used on.
 
-TOOLS: 
+## Tools: 
  
 A list of the software used for the development of the art assets:
 
