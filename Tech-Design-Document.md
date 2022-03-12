@@ -80,6 +80,7 @@ variable: camelCase
 function: PascalCase, comments simple introduction
 
 ### Class convention
+It manages itself, taking into account OOP thinking.
 
 ### Function convention
 
@@ -87,7 +88,15 @@ The function must include the minimum necessary to achieve the objective.
 If it receives any parameter, its use must be explained in the comment.
 If it returns any value, it must also be explained.
 The name of the function must present what this function does.
-![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/FuncConvention.png)
+
+```c	
+        /// <summary>
+	/// This is example func, don't return anything
+	/// </summary>
+	/// <param name="a"> a variable that don't make sense </param>
+	void ExampleFunc(int a);
+
+```
 
 ### XML struct
 
