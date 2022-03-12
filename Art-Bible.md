@@ -50,3 +50,7 @@ The camera are in midle of the room and is static.
 ## Perspective
 
 The perspective is a top down where you see the player from the side.
+
+## Transition
+
+The transitions is a simple face to black when you pass to the another room
