@@ -1,5 +1,3 @@
-Hola
-
 # Technical Guidelines
 
 In this section will be stated which are the rules and production of our art for the members of the team.
