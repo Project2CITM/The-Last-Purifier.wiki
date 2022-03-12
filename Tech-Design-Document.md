@@ -83,6 +83,12 @@ function: PascalCase, comments simple introduction
 
 ### Function convention
 
+The function must include the minimum necessary to achieve the objective.
+If it receives any parameter, its use must be explained in the comment.
+If it returns any value, it must also be explained.
+The name of the function must present what this function does.
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/FuncConvention.png)
+
 ### XML struct
 
 ### Performance budgets
