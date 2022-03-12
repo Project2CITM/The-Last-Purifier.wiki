@@ -69,6 +69,13 @@ We have 4 important classes in the project to make the development process easie
  - 2 GameObject:
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/GameObject.png)
+ - 3 Scene:
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Scene.png)
+ - 4 GUI:
+
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/GUI.png)
+
 ### Branching
 
 ### Naming convention
