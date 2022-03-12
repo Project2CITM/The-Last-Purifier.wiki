@@ -3,7 +3,8 @@
   - 1.1 - [Exporting](#Exporting)
   - 1.2 - [Tools](#Tools)
 - 2 - [Camera](#Camera)
-
+  - 2.1 - [POV](#POV)
+  - 2.2 - [Prespective](#Prespective)
 
 # Technical Guidelines
 
@@ -41,3 +42,11 @@ We will use it for the creation of the game map.
 ***
 
 # Camera
+
+## POV
+
+The camera are in midle of the room and is static.
+
+## Perspective
+
+The perspective is a top down where you see the player from the side.
