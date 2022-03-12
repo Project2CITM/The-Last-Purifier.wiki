@@ -36,7 +36,7 @@ This is a 2D Roguelike, the player wakes up in a town under a catacomb, and the 
 
 ### What are we looking for?
 
--A dynamic random map system that can create any size map easily.
+A dynamic random map system that can create any size map easily.
 
 ### Technical risks
 
