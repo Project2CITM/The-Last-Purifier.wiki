@@ -76,8 +76,6 @@ We have 4 important classes in the project to make the development process easie
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/GUI.png)
 
-### Branching
-
 ### Naming convention
 
 #DEFINE: UPPERCASE
