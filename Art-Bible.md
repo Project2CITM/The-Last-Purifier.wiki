@@ -7,6 +7,8 @@
   - 2.2 - [Prespective](#Prespective)
   - 2.3 - [Character Position](#Character-Position)
   - 2.4 - [Transition](#Transition)
+- 3 - [UI](#UI)
+
 
 # Technical Guidelines
 
