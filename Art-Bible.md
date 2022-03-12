@@ -2,6 +2,8 @@
 - 1 - [Technical Guidelines](#Technical_Guidelines)
   - 1.1 - [Exporting](#Exporting)
   - 1.2 - [Tools](#Tools)
+- 2 - [Camera](#Camera)
+
 
 # Technical Guidelines
 
@@ -37,3 +39,5 @@ We will use it for the creation of the game map.
 
 
 ***
+
+# Camera
