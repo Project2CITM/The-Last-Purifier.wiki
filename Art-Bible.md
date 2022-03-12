@@ -1,5 +1,5 @@
 # _Index_
-- 1 - [Technical Guidelines](#Technical_Guidelines)
+- 1 - [Technical Guidelines](#Technical-Guidelines)
   - 1.1 - [Exporting](#Exporting)
   - 1.2 - [Tools](#Tools)
 - 2 - [Camera](#Camera)
