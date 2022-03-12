@@ -41,6 +41,7 @@ A dynamic random map system that can create any size map easily.
 
 The complexity of AI
 Playability of random maps
+Command pattern for player skills (cards)
 
 ### Platform
 
@@ -55,7 +56,7 @@ Windows 10 32/64bit
 ### Game struct
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Game%20Struct.png)
 ### Player controller
-
+![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Player.png)
 ***
 
 ## Code Overview
