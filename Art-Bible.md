@@ -28,6 +28,8 @@ Principally used for making or modifying sprites.
 
 * Tiled:
 
+We will use it for the creation of the game map.
+
 ![image](https://user-images.githubusercontent.com/79161178/158026786-57871df5-f444-49a0-bfb8-ba3001758c95.png)
 
 
