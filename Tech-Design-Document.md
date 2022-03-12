@@ -11,7 +11,6 @@
 - 2 - [GamePlay](#GamePlay)
   - 2.1 - [Game struct](#Game-struct)
   - 2.2 - [Player controller](#Player-controller)
-  - 2.3 - [Example code](#Example-code)
 
 - 3 - [Code Overview](#Code-Overview)
   - 3.1 - [UML](#UML)
@@ -56,9 +55,6 @@ Windows 10 32/64bit
 ### Game struct
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Game%20Struct.png)
 ### Player controller
-
-### Example code
-
 
 ***
 
