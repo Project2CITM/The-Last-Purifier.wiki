@@ -65,3 +65,7 @@ The transitions is a simple face to black when you pass to the another room
 ***
 
 # UI
+
+## Animations
+
+## Menu items & HUD
