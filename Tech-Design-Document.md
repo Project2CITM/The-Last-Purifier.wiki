@@ -94,7 +94,7 @@ Stable 60fps
 
 RAM < 50mb
 
-Memory < 30mb
+Memory < 100mb
 
 ***
 
