@@ -63,16 +63,16 @@ Windows 10 32/64bit
 
 ### UML
 We have 4 important classes in the project to make the development process easier and smoother:
- - 1 Module:
+ - Module:
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Modules.png)
- - 2 GameObject:
+ - GameObject:
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/GameObject.png)
- - 3 Scene:
+ - Scene:
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/Scene.png)
- - 4 GUI:
+ - GUI:
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/TDD/GUI.png)
 
