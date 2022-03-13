@@ -4,6 +4,8 @@
 
 **_Game Logo_**
 
+***
+
 ![Team Logo](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/Home/Team_Logo.png)
 **_Team Logo_**
 ***
