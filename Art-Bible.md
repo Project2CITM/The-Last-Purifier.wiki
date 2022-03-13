@@ -8,9 +8,9 @@
   - 2.3 - [Character Position](#Character-Position)
   - 2.4 - [Transition](#Transition)
 - 3 - [UI](#UI)
-- 4 - [Art Style](#Art Style)
+- 4 - [Art Style](#Art-Style)
 - 5 - [L.O.D](#L.O.D)
-- 6 - [Color Palette](#Color Palette)
+- 6 - [Color Palette](#Color-Palette)
 
 # Technical Guidelines
 
