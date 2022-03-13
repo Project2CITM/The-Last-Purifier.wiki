@@ -30,8 +30,9 @@ In this section that talks about the Quality Assurance (QA) plan, we will be exp
 ## Production Workflows
 
 ### Pre-Production
-
+<p align=justify>
 For the first phase of the project development, we had the time to gather all the necessary documentation. We came up with a roguelike game idea, established it through a few meetings with the team. Then, we started cleaning the programming template that we were going to use and left it all prepared.
+</p>
 
 #### Workflow:
 
@@ -39,8 +40,10 @@ For the first phase of the project development, we had the time to gather all th
 
 ### Production
 
+<p align=justify>
 For the second & third phase of the project development, we are going to start on March 14th. During this phase, our objective is to let the player enjoy the game with the minimum, in other words, to have finished the design of the game, programmed all the main mechanics of the game, that way, it will provide a wide view of all the project. 
 As for quality assurance, the QA manager and the team must start with the testing.
+</p>
 
 #### Workflow:
 
@@ -72,17 +75,19 @@ The main reason is that it is very useful and easy to use and learn.
 ### Optick
 
 ![image](https://user-images.githubusercontent.com/79161178/156404204-58040c31-70e7-44b4-8116-e5b640322540.png)
-
+<p align=justify>
 Optick is a super-lightweight C++ profiler for games. It will tell us the space (memory) or time complexity of a program, with that in mind, it will let us know how optimized our program is or where we should focus on, to upgrade the performance of the project.
+</p>
 
 ***
 
 ## Milestones delivery protocol
 
 ### Internal:
-
+<p align=justify>
 We will meet every Saturday, and a build will be made every Friday. 
 In the Saturday session, a QA test will be made by X members of the team and the QA manager. This session may last from 1 to 2 hours. In these sessions, we will test all the implementations uploaded onto the project through internal or external testing. 
+</p>
 
 ### External:
 
@@ -110,10 +115,10 @@ The week before a milestone, the team must focus on the QA to do this it would b
 ### Testing & Reporting Workflow:
 
 ![image](https://user-images.githubusercontent.com/79161178/156413475-3a142911-c1b1-487c-a86e-9ead0563ab7b.png)
-
+<p align=justify>
 This workflow explains the process our group has followed when a bug is found. The first step is to check if we already solved it before, if not we define an issue through the tool GitHub issues following the bug reporting template. After defining, the issue will be assigned to a member, and when that member solves that bug, it should be tested. Once the testing is done, the tester will determine if that bug is fixed or not. If it isn't, that issue will be reopened, and we will have to try again.
 On the other hand, if the tester determines that it is fixed, the method used to fix that bug will be written on a document.
-
+</p>
 We have chosen this workflow because it allows us to not commit the same mistakes with the bugs and settle them down as soon as possible.
 
 ### Bug Report Template:
@@ -183,19 +188,19 @@ In order to avoid the maximum number of bugs possible our team has used a few te
 ## Process for Quality Assurance 
 
 ### Internal QA 
-
+<p align=justify>
 Like it’s said on this document, a QA test session will take place on Fridays.
 If it’s a week before a milestone, this test session could group the whole team, and it might last more than usual.
 During these sessions, every bug found will be reported in GitHub issues in the way that it is explained in the previous segments.
 After the session, the QA Manager will be the duty manager and will revise that every bug is well-defined.
+</P>
 
 ### External QA
-
+<p align=justify>
 We will let an external person of the project test our product. The external tester will play the game differently than the team, so it will give us a bit of feedback. Meanwhile, the tester is playing, a few members of the team will have to keep an eye on the play to ensure nothing is missed, and the game is fun as intended.
 This tester would have to be sincere. Furthermore, the team must decide if the tester is a suitable person for doing the quality assurance.
+</P>
 
 ### External QA workflow
 
 ![image](https://user-images.githubusercontent.com/79161178/156417870-9a4e6be1-7b80-466e-90f3-64b4d52a92a0.png)
-
-
