@@ -195,5 +195,16 @@ Memory < 500mb
 ***
 
 ## Task List
-
 ### Milestone
+We will use HacknPlan to manage tasks and timeline theme:
+![Design sprint image couldn't load.](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/ProductionPlan/sprint1.PNG)
+
+Estimated development date: 
+
+ - Design (_21/02/2022 -> 13/03/2022_)  
+
+ - Vertical Slice (_13/03/2022 -> 17/04/2022_)  
+
+ - Alpha (_17/04/2022 -> 15/05/2022_)  
+
+ - Gold (_15/05/2022 -> 9/06/2022_)  
