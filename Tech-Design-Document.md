@@ -39,8 +39,12 @@ A dynamic random map system that can create any size map easily.
 ### Technical risks
 
 The complexity of AI
+
 Playability of random maps
+
 Command pattern for player skills (cards)
+
+
 
 ### Platform
 
@@ -194,10 +198,12 @@ Memory < 500mb
 
 ### External Libraries
 
-- Box2D
-- PugiXml
-- SDL
-- SDL
+- Box2D: To simulate physics easily
+- PugiXml: To facilitate the reading and writing of XML
+- SDL: Base of our engine, to create a window.
+- SDL_image: To load the images and use them in the game
+- SDL_mixer: To load the audios and be able to use them in the game
+- Optick: Tool to be used to optimize game performance
 
 ***
 
