@@ -43,7 +43,7 @@
 
 # Index
 
- * [Art Bible(Falta link)]()
+ * [Art Bible](https://github.com/Project2CITM/The-last-purifier/wiki/Art-Bible)
 
  * [Audio Bible](https://github.com/Project2CITM/Proyecto2/wiki/Audio-Bible)
 
