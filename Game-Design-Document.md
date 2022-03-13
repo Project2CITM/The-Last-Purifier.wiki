@@ -45,15 +45,18 @@
 ## Story Overview
 ### Context
 ![Catacombs1](https://user-images.githubusercontent.com/44169046/157414675-246b6bdf-4bce-4cc3-b5b6-566ccce0f1f7.PNG)
-
+<p align=justify>
 After death there is the soul world, a world divided in three big empires: heaven, purgatory and hell. There was perfect peace between them a century ago, when Nix, the hell king, decided to stop that peace by sending an army of demons with the mission of conquering the other two empires. 
-
+</p>
+<p align=justify>
 In this situation the “Purifiers” emerged, a group of beings chosen by Helios, the heaven king. This creatures had supernatural force and were Gaia bearers, gloves created by angels in heaven which are able to collect souls from hell beasts and use their powers against themselves.
-
+</p>
+<p align=justify>
 Purifiers fought during decades against Nix, impeding him from conquering the territory. The major problem of this is that Purifiers were scarcer and scarcer as decades went by. After 80 years of war, Purifiers had to back up reaching heaven's gates.
-
+</p>
+<p align=justify>
 It all seemed lost and the worst was being expected, Nix was going to control the three empires until…
-
+</p>
 
 ### Story
 ![Catacombs2](https://user-images.githubusercontent.com/44169046/157415648-794e862f-0e8e-4fcf-a368-e32f645ec027.PNG)
@@ -67,36 +70,44 @@ At that moment the leaders of the purifiers met to decide how to reach the secon
 There were only 2 big problems, since purgatory was conquered, hell had 3 floors instead of 2 and the other big problem was the power to modify the terrain of the leaders of hell so that every time they tried to reconquer territory, everything was in different places.
 The fear of the unexplored made all the purifiers think twice about continuing with the plan, but a phrase from Gardel made them all make a decision.
 "What kind of world will we leave to the next people who are going to inhabit this place if we don't fight, now that we have a chance we go for it"
-
+</p>
+<p align=justify>
 A few days later the group of purifiers left ready for the last mission.
 It was a long path full of losses until they reached the stairs to the second floor, where to get down they had to kill a ruthless giant. There were only five left and hopes had evaporated.
-
+</p>
+<p align=justify>
 At that very moment, a few meters from the villa, the last purifier had arrived. A young man with the perfect genes who had left the world of the living much earlier than expected.
 He was confused and scared. He didn't know why he was there nor did he remember where he came from. In the distance he saw a man in a robe who asked him for help. Lost and disoriented he went towards the man. The old lord was practically dead. He seemed to have sustained injuries in a fight against a very strong enemy. In his last breath, the man gave him a glove and told him to run towards the town in the background.
 Once he arrived at the town, it was explained to him that he was in a small town called Harpedia located at the gates of heaven and used as a base for the Purifiers, a group of chosen ones with special genes and bearers of a celestial glove called Gaia. They were the ones chosen to fight against the demons and try to stop their total domination throughout the world of souls.
-
+</p>
+<p align=justify>
 He explained that they had recently gone to the center of hell to kill Nix, king of hell, and that they had not been heard from for a long time but that he could not go to see what was happening because he had to defend the village. .
 At that moment he offered to learn the art of the purifier and be the one to go see how the other companions were doing.
 After a long explanation and practice session he was ready to go exploring.
 He didn't know what he could get through but he felt he was capable of it.
-
+</p>
+<p align=justify>
 Everything was very dark and sharp sounds could be heard in the distance.
 As he was advancing he was coming across the corpses of people. Some had no arms, others were in pieces, etc… What he was sure of was that he was in real danger and that he was facing something truly terrifying and ruthless.
-
+</p>
+<p align=justify>
 He was advancing until he met Gardel who informed him about the bad situation in which they found themselves. Most of them had fallen, and the defender on the stairs was too strong for any of them to kill.
- 
+ </p>
+<p align=justify>
 Despite the information that Gardel had given him and the orders that he had to only report on the status of the mission, he ventured and decided to go after the enemy and finish the work of the fallen purifiers.
 After a long and hard fight he managed to finish off the defender of the gate and open the way for the others to continue with the plan.
 There were only a few left and it was feared that he was the last hope and that the future of the world of souls was at his back.
 After countless suffering and many casualties, he managed to reach the doors of the third floor but a great problem resided, a great enemy protected the doors from anyone who wanted to pass. A black, winged demon with features resembling a raven but much larger in size.
 After another long fight he managed to kill the demon but there was a problem, all the other purifiers had fallen and only he was left. All hope resided in him.
 He had never thought he would get this far and he was starting to get nervous and scared and he just wanted to go back but he knew he couldn't stop himself.
-
+</p>
+<p align=justify>
 And now, he was only one step away from ending it all.
 Everything and that fear had one thing clear, in it resided a great power and had managed to understand the glove and dominate it in a way that no other purifier had done in centuries.
 With that in mind he embarked on a search for Nix to end it all once and for all.
 This plant was much worse than the others. It was full of very powerful enemies and it was all much bigger. It seemed like a maze that would never end.
-
+</p>
+<p align=justify>
 After nearly dying a lot of times, he managed to reach an area different from the others. All the walls were covered in blood and everything had a different aura.
 He managed to reach a very large door full of inscriptions.
 The door seemed locked but after an intense search he found a button that allowed him to open the door and behind it, Nix was sitting on his throne waiting for his arrival. Something monstrous was expected but he was just an old man who needed a cane to walk. Confident he entered the room and Nix jumped on his back. He quickly drew the sword and activated the gauntlet. He tried to attack again and again but Nix was too fast. He was unlike anything he had seen so far.
@@ -429,8 +440,10 @@ The explosion of this creature deals damage also to other enemies. The damage of
 
 #### Mini-Bosses
 
+<p align=justify>
 Mini bosses can appear at any level of the Run and there can be more the one on a level. Some of those bosses might be guarding the entrance to the next level while some might guard a precious chest or the Seal(A safe exit of the run).
 Mini-Bosses are aimed to be easy to learn bosses that serve as way to prepare player for Run bosses. They also drop the best cards that the player can obtain.
+</p>
 
 Common things along all Mini-Bosses:
 Once the player is in a fight with a mini-boss, the health of the boss is displayed as a bar on the top part of the screen.
