@@ -77,10 +77,15 @@ On arriving to the town, we see how this one is very unpleasant and morbid.
 ## Game Flow
 ![Project2 game flow diagram drawio](https://user-images.githubusercontent.com/44169046/157429406-dc83248e-6412-4e7d-ade0-e61608db4e06.png)
 [Click this link for a better view of the image](https://user-images.githubusercontent.com/44169046/157429406-dc83248e-6412-4e7d-ade0-e61608db4e06.png)
+
 ## Controls
 ### Keyboard
 
+![Keyboard](https://user-images.githubusercontent.com/44169046/158056680-0cec0330-9bf0-4f6a-9343-324eb5bff201.png)
+
 ### Controller
+
+![Controller](https://user-images.githubusercontent.com/44169046/158056678-bb336fac-e549-4999-aa29-08f110327ccf.png)
 
 ## Front-end of the game
 
