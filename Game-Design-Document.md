@@ -109,7 +109,7 @@ After hours of non-stop fighting, he remembered his past and how bad he had been
 In that moment a power never felt before surged from the depths of his being.
 He was suddenly much faster and could teleport from one place to another. With this inner roar he managed to pierce Nix's heart and finally end the suffering he had imposed on the world.
 
-
+### Screenplay
 
 ## Game Pillars
 ![GamePillars drawio (1)](https://user-images.githubusercontent.com/44169046/157423983-a5820b9b-2b55-4d3a-82d9-efdfbf525e6f.png)
