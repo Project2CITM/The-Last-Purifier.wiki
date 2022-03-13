@@ -4,7 +4,8 @@
 
 ***
 
-# Synopsis of The Purifier
+# The Last Purifier Synopsis
+The main character is 
 
 
 ***
