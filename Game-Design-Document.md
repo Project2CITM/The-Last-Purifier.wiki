@@ -474,7 +474,9 @@ _Corrupted Purifier concept art_
 
 #### Run Bosses
 
+<p align=justify>
 This type of bosses are located on the third level of the Run and they are the final fight of this one. They have much more health than a Mini-boss and they are also harder to beat.
+</p>
 
 Common things along all Run Bosses:
 Once the player is in a fight with a mini-boss, the health of the boss is displayed as a bar on the top part of the screen.
