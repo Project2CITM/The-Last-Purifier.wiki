@@ -39,7 +39,7 @@ Hell is full of violence. The sounds of fighting are the usual, and you can’t 
 
 # Music and SFX style
 
-## Music
+## [Music](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/Music)
 
 ### Style
 Our music style will reflect the three main Audio Pillars, Ominous Presence, No escape from hell and Violence. Depending on the soundtrack, we will pursue a more intriguing or violent style of music. We’re looking for the feeling of tension and unsettling, and so should the music reflect.
@@ -55,7 +55,7 @@ All music will be created using digital tools or will be acquired through free c
 In order to reflect our main Audio Pillars, we’ll apply different volumes on our music depending on the current scenario the player is in. When we are on exploration, without any sort of combat, music volume will fade with the ambience SFX. Once we get in combat with normal enemies, volume will rise the necessary amount to create an ambience of action. Finally, when fighting a boss, music will be the main component of the sound experience, looking to embrace the moment of challenge at it’s fullest.
 
 
-## SFX
+## [SFX](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/SFX)
 
 ### Ambience
 Most scenes on the game will be placed on hostile, dark and ominous ambient. The background sound on these main areas will be of howling wind carrying a variety of unsettling sounds, such as whispers and wails.
@@ -67,7 +67,7 @@ On the Hub, where our player is the safest, background sounds are still hostile 
 These are the main SFXs that used in the game. To check all audio effects, click [here](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio)
 
 
-**Player**
+**[Player](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/SFX/Player)**
 
 * Attack sound.
 * Dodging/rolling
@@ -76,13 +76,13 @@ These are the main SFXs that used in the game. To check all audio effects, click
 * Walking sound
 * Picking Up spell
 	
-**NPCs**
+**[NPCs](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/SFX/NPCs)**
 
 * Dialogue sound.
 * Small SFX of humming, coughing, laughing, etc…
 * SFX for shops, specially buying items.
 
-**Enemies**
+**[Enemies](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/SFX/Enemies)**
 
 * Attack sound
 * Continuous sound that identifies that enemy
@@ -90,7 +90,7 @@ These are the main SFXs that used in the game. To check all audio effects, click
 
 These are the main SFXs every enemy will have. Special enemies, such as a boss or mini-boss, will have additional SFXs for special abilities.
 
-**UI**
+**[UI](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/SFX/UI)**
 
 * Hover over option
 * Select/Click on option
