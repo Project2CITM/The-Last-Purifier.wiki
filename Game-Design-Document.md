@@ -64,13 +64,51 @@ It all seemed lost and the worst was being expected, Nix was going to control th
 ### Story
 ![Catacombs2](https://user-images.githubusercontent.com/44169046/157415648-794e862f-0e8e-4fcf-a368-e32f645ec027.PNG)
 
-The game starts with the protagonist waking up inside a room of an unknown stone structure in the dark and with a heavy and humid atmosphere. The protagonist doesn’t remember or know anything and after completely waking up he leaves the room.
-Outside of the room there is a long and dark corridor with some candles, on one side a figure can be seen. It’s a figure of a man with a mage habit whose hood partially covers his face, the man is sitting on the floor while supporting he’s back on the wall. He’s carrying a staff and on one arm he has a strange glowing glove. The mage calls the protagonist and he slowly moves towards him, once close it can be seen how the man is vomiting blood from his mouth. Without hesitation the man tells our protagonist the direction he has to take to get to a safe place and asks him to carry with his staff along with a bag with herbs.
+Tranquility reigned in Harpedia after the victory in the last battle. Unfortunately, it was going to come to an end in a few moments, when a direct message arrived from Helios that warned that the last human beings with the genes to be purifiers had become extinct.
+Gardel, governor of Harpedia, went blank when reading such a caliber of news. Any chance of winning had been diluted.
+Gardel spread the news throughout Harpedia explaining a plan for the final battle.
+After time of study and exploration, they realized that hell was not a single floor, but rather an upper floor with the entire army and inhabitants of the empire and a lower floor where the most powerful beings and leaders of the empire could be found. hell.
+At that moment the leaders of the purifiers met to decide how to reach the second floor and end the pressure of hell.
+There were only 2 big problems, since purgatory was conquered, hell had 3 floors instead of 2 and the other big problem was the power to modify the terrain of the leaders of hell so that every time they tried to reconquer territory, everything was in different places.
+The fear of the unexplored made all the purifiers think twice about continuing with the plan, but a phrase from Gardel made them all make a decision.
+"What kind of world will we leave to the next people who are going to inhabit this place if we don't fight, now that we have a chance we go for it"
 
-Following the man’s indications the protagonist moves along some rooms with obstacles until finally getting outside the structure. It is very dark and after some seconds once the eyes are used to dark, it can be seen how our protagonist is inside a gigantic catacomb with a town in the middle and what seems to be an enormous maze that is constantly shifting.
-Once there our protagonist meets an old man that just by seeing the staff he immediately understands the situation. He only tells our protagonist to follow him because they don’t have much time until the maze “eats them”.
+A few days later the group of purifiers left ready for the last mission.
+It was a long path full of losses until they reached the stairs to the second floor, where to get down they had to kill a ruthless giant. There were only five left and hopes had evaporated.
 
-On arriving to the town, we see how this one is very unpleasant and morbid.
+At that very moment, a few meters from the villa, the last purifier had arrived. A young man with the perfect genes who had left the world of the living much earlier than expected.
+He was confused and scared. He didn't know why he was there nor did he remember where he came from. In the distance he saw a man in a robe who asked him for help. Lost and disoriented he went towards the man. The old lord was practically dead. He seemed to have sustained injuries in a fight against a very strong enemy. In his last breath, the man gave him a glove and told him to run towards the town in the background.
+Once he arrived at the town, it was explained to him that he was in a small town called Harpedia located at the gates of heaven and used as a base for the Purifiers, a group of chosen ones with special genes and bearers of a celestial glove called Gaia. They were the ones chosen to fight against the demons and try to stop their total domination throughout the world of souls.
+
+He explained that they had recently gone to the center of hell to kill Nix, king of hell, and that they had not been heard from for a long time but that he could not go to see what was happening because he had to defend the village. .
+At that moment he offered to learn the art of the purifier and be the one to go see how the other companions were doing.
+After a long explanation and practice session he was ready to go exploring.
+He didn't know what he could get through but he felt he was capable of it.
+
+Everything was very dark and sharp sounds could be heard in the distance.
+As he was advancing he was coming across the corpses of people. Some had no arms, others were in pieces, etc… What he was sure of was that he was in real danger and that he was facing something truly terrifying and ruthless.
+
+He was advancing until he met Gardel who informed him about the bad situation in which they found themselves. Most of them had fallen, and the defender on the stairs was too strong for any of them to kill.
+ 
+Despite the information that Gardel had given him and the orders that he had to only report on the status of the mission, he ventured and decided to go after the enemy and finish the work of the fallen purifiers.
+After a long and hard fight he managed to finish off the defender of the gate and open the way for the others to continue with the plan.
+There were only a few left and it was feared that he was the last hope and that the future of the world of souls was at his back.
+After countless suffering and many casualties, he managed to reach the doors of the third floor but a great problem resided, a great enemy protected the doors from anyone who wanted to pass. A black, winged demon with features resembling a raven but much larger in size.
+After another long fight he managed to kill the demon but there was a problem, all the other purifiers had fallen and only he was left. All hope resided in him.
+He had never thought he would get this far and he was starting to get nervous and scared and he just wanted to go back but he knew he couldn't stop himself.
+
+And now, he was only one step away from ending it all.
+Everything and that fear had one thing clear, in it resided a great power and had managed to understand the glove and dominate it in a way that no other purifier had done in centuries.
+With that in mind he embarked on a search for Nix to end it all once and for all.
+This plant was much worse than the others. It was full of very powerful enemies and it was all much bigger. It seemed like a maze that would never end.
+
+After nearly dying a lot of times, he managed to reach an area different from the others. All the walls were covered in blood and everything had a different aura.
+He managed to reach a very large door full of inscriptions.
+The door seemed locked but after an intense search he found a button that allowed him to open the door and behind it, Nix was sitting on his throne waiting for his arrival. Something monstrous was expected but he was just an old man who needed a cane to walk. Confident he entered the room and Nix jumped on his back. He quickly drew the sword and activated the gauntlet. He tried to attack again and again but Nix was too fast. He was unlike anything he had seen so far.
+After hours of non-stop fighting, he remembered his past and how bad he had been because of a person who wanted to have the power of everything, his parents.
+In that moment a power never felt before surged from the depths of his being.
+He was suddenly much faster and could teleport from one place to another. With this inner roar he managed to pierce Nix's heart and finally end the suffering he had imposed on the world.
+
 
 
 ## Game Pillars
