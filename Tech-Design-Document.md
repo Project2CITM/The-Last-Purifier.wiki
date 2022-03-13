@@ -14,17 +14,16 @@
 
 - 3 - [Code Overview](#Code-Overview)
   - 3.1 - [UML](#UML)
-  - 3.2 - [Branching](#Branching)
-  - 3.3 - [Naming convention](#Naming-convention)
-  - 3.4 - [Class convention](#Class-convention)
-  - 3.5 - [Function convention](#Function-convention)
+  - 3.2 - [Naming convention](#Naming-convention)
+  - 3.3 - [Class convention](#Class-convention)
+  - 3.4 - [Function convention](#Function-convention)
+  - 3.5 - [Code convention](#Code-convention)
   - 3.6 - [XML struct](#XML-struct)
   - 3.7 - [Performance budgets](#Performance-budgets)
+  - 3.8 - [External Libraries](#External-Libraries)
 
 - 4 - [Task List](#Task-List)
   - 4.1 - [Milestone](#Milestone)
-  - 4.2 - [Timeline](#Timeline)
-
 ***
 
 ## Project Overview
@@ -78,17 +77,18 @@ We have 4 important classes in the project to make the development process easie
 
 ### Naming convention
 
-#DEFINE: UPPERCASE
+```c
+#define: UPPERCASE
 
-variable: camelCase
+int camelCase;
 
-function: PascalCase, comments simple introduction
-
+//comments simple introduction
+void PascalCase(){};
+```
 ### Class convention
 It manages itself, taking into account OOP thinking.
 
 ### Function convention
-
 The function must include the minimum necessary to achieve the objective.
 If it receives any parameter, its use must be explained in the comment.
 If it returns any value, it must also be explained.
@@ -100,10 +100,89 @@ The name of the function must present what this function does.
 	/// </summary>
 	/// <param name="a"> a variable that don't make sense </param>
 	void ExampleFunc(int a);
+```
 
+### Code convention
+```c
+// Use of ternary operation in cases of changing a value of a number that depends on location
+a = a < 5 ? 0 : 10;
+
+//If you would only do one thing after an if, while or for, you can pass {}
+if (a < 5) move=true;
+while (a < 5) move=true;
+for (int i = 0; i < 5 ; ++i) a++;
 ```
 
 ### XML struct
+
+ - XML config: This structure allows us to easily load all the information necessary to initialize the engine and game. This struct is allowing to expand.
+
+```XML
+<config>
+  <app>
+    <title>PROJECT 2!</title>
+​   <organization>UPC</organization>
+  </app>
+
+  <renderer>
+    <vsync value = "true"/>
+  </renderer>
+
+  <window>
+    <resolution width = "1280" height = "720" scale = "1"/>
+    <fullscreen value = "false"/>
+    <borderless value = "false"/>
+    <resizable value = "false"/>
+    <fullscreen_window value = "false"/>
+  </window>
+
+  <textures>
+    <!-- Characters Example -->
+    <Character1 width = "32" height = "32" layer = "1" orderInLayer = "3.0" scale = "0.5" path="Assets/textures/MainCharacters/character1.png"/> 
+  </textures>
+
+  <audios>
+    <!-- Audio Example -->
+    <Example path = "Assets/audio/fx/example.wav" volum = "15"/>
+  </audios>
+
+  <scenes>
+  </scenes>
+
+</config>
+```
+
+ - XML save: Save the state of the game to later replay the scene you were playing. This struct is allows to expand.
+```xml
+<game_state>
+
+<!-- El mapa que hemos creado y sus informaciones  -->
+	<Map>
+		<ExampleTile positionX ="0" positionY = "7" isAcces = "true" tmxTileSet = "20"> 
+	</Map>
+
+
+<!-- Player informations -->
+	<Player>
+	</Player>
+
+<!-- gameobjects in the scene and their statuses -->
+	<GameObjects>
+		<Enemies>
+		</Enemies>
+
+		<Obstacles>
+		</Obstacles>
+
+		<PowerUps>
+		</PowerUps>
+
+		<NPC>
+		</NPC>
+	</GameObjects>
+
+</game_state>
+```
 
 ### Performance budgets
 
@@ -111,12 +190,10 @@ Stable 60fps
 
 RAM < 50mb
 
-Memory < 100mb
+Memory < 500mb
 
 ***
 
 ## Task List
 
 ### Milestone
-
-### Timeline
