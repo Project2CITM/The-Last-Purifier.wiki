@@ -39,7 +39,7 @@ This button displays a menu where you can adjust the music and fx volume, or you
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/Setting.png)
 
 
-### Credtis
+### Credits
 This button displays a menu where you can see the developers of this game, the mentions to the author of the art and audio and some special mentions.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/credtis.png)
