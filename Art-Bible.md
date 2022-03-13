@@ -75,6 +75,14 @@ We just want a simple UI were you can see and find the resources of the player, 
 
 ***
 
+# Art Style
+
+The graphic style of our game is based on dark fantasy pixelart. The assets we will use on this project are from itch.io or made by us.
+
+
+***
+
+
 # L.O.D
 
 By taking into consideration the resources and time our project has, our intention is to achieve a great level of detail without overloading the player, in order to do that we will provide the player with an exciting and pleasant play trough with the minimum number of details possible. The few details that will remain will have the purpose of retaining the player inside the magic circle and make the player feel that the level is alive. 
