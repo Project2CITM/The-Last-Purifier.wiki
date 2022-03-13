@@ -69,10 +69,7 @@ The transitions is a simple fade to black when changing between floors and hub.
 ***
 
 # UI
-
-## Animations
-
-## Menu items & HUD
+We just want a simple UI were you can see and find the resources of the player, those of that run, like the HP or abilities, or the external ones, the souls to unlock the multiple abilities.
 
 
 ***
