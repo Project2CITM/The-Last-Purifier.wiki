@@ -156,7 +156,7 @@ La primera vez que haga algo(ej: ir a la zona donde se mejore el gadget), se le 
 
 Una vez el jugador termine de dar vueltas y se disponga a ir hacia la zona donde se empieza la run, un npc le parará y le explicará los peligros que conlleva entrar ahí.
 
-	-Persona con túnica 3: Espera! Si cruzas esta puerta te expondrás a los peligros del infierno exterior. Siempre que quieras puedes volver aquí gastando x almas. El guante que llevas en el brazo lleva incorporado un detector de pulsaciones. En caso de que sean muy bajas y estés a punto de morir consumirá una gran cantidad de almas para volver a la aldea. Buena suerte purificador, confiamos en ti. 
+-Persona con túnica 3: Espera! Si cruzas esta puerta te expondrás a los peligros del infierno exterior. Siempre que quieras puedes volver aquí gastando x almas. El guante que llevas en el brazo lleva incorporado un detector de pulsaciones. En caso de que sean muy bajas y estés a punto de morir consumirá una gran cantidad de almas para volver a la aldea. Buena suerte purificador, confiamos en ti. 
 
 A partir de este punto, el jugador puede jugar de forma libre hasta encontrarse con diferentes npc’s en diferentes salas especiales. Estos npc’s ayudarán al jugador a entender su historia, de donde viene y para qué está aquí.
 
@@ -177,7 +177,7 @@ Posteriormente, el jugador devolverá la carta al NPC y este dirá: N.. no puede
 Frase 5: Ellos solo quieren morir en paz…
 Frase 6: Es ver esa puerta y vuelven todos esos recuerdos de batallas pasadas…
 Frase 7: Nadie ha llegado aun al tercer piso. Me pregunto que habrá ahí.
-Frase 8: 
+
 
 
 
