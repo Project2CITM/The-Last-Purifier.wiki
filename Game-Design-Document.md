@@ -492,4 +492,5 @@ _Raven concept art_
 ## Maps
 
 The map consists of 3 floors generated procedurally. Once the player enters one floor the game generates a maze of attached rooms.
-
+![MapImage](https://github.com/Project2CITM/The-last-purifier/blob/main/img/wiki_img/map)
+_Example of a generated map_
