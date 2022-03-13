@@ -58,6 +58,7 @@ It all seemed lost and the worst was being expected, Nix was going to control th
 ### Story
 ![Catacombs2](https://user-images.githubusercontent.com/44169046/157415648-794e862f-0e8e-4fcf-a368-e32f645ec027.PNG)
 
+<p align=justify>
 Tranquility reigned in Harpedia after the victory in the last battle. Unfortunately, it was going to come to an end in a few moments, when a direct message arrived from Helios that warned that the last human beings with the genes to be purifiers had become extinct.
 Gardel, governor of Harpedia, went blank when reading such a caliber of news. Any chance of winning had been diluted.
 Gardel spread the news throughout Harpedia explaining a plan for the final battle.
@@ -102,6 +103,7 @@ The door seemed locked but after an intense search he found a button that allowe
 After hours of non-stop fighting, he remembered his past and how bad he had been because of a person who wanted to have the power of everything, his parents.
 In that moment a power never felt before surged from the depths of his being.
 He was suddenly much faster and could teleport from one place to another. With this inner roar he managed to pierce Nix's heart and finally end the suffering he had imposed on the world.
+</p>
 
 ### Character List
 
