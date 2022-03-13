@@ -78,6 +78,7 @@ We just want a simple UI were you can see and find the resources of the player, 
 # Art Style
 
 The graphic style of our game is based on dark fantasy pixelart. The assets we will use on this project are from itch.io or made by us.
+Our team choose this style because we strongly believe that is the one which suits the best with the game's narrative.
 
 
 ***
