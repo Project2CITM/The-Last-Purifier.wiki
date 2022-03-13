@@ -52,10 +52,14 @@
 ### Context
 ![Catacombs1](https://user-images.githubusercontent.com/44169046/157414675-246b6bdf-4bce-4cc3-b5b6-566ccce0f1f7.PNG)
 
-The game takes place in a huge catacomb where there is a town in the middle of it and everything else outside of this town is a huge maze. This maze is alive and constantly shifting form.
-The town is the only safe space since everything else outside of it is infested with devil creatures. The town is not self-sustainable and requires people to journey into the maze to collect and gather all the resources that they lack.
-In this town there is a set of gauntlets that someone found on a journey a long time ago. These gauntlets allow people wielding them to cast the same magic that the creatures of the maze have but for that it requires to consume the very own soul of those foes.
-Only the people that adventure into the maze are allowed to carry one of those gauntlets.
+After death there is the soul world, a world divided in three big empires: heaven, purgatory and hell. There was perfect peace between them a century ago, when Nix, the hell king, decided to stop that peace by sending an army of demons with the mission of conquering the other two empires. 
+
+In this situation the “Purifiers” emerged, a group of beings chosen by Helios, the heaven king. This creatures had supernatural force and were Gaia bearers, gloves created by angels in heaven which are able to collect souls from hell beasts and use their powers against themselves.
+
+Purifiers fought during decades against Nix, impeding him from conquering the territory. The major problem of this is that Purifiers were scarcer and scarcer as decades went by. After 80 years of war, Purifiers had to back up reaching heaven's gates.
+
+It all seemed lost and the worst was being expected, Nix was going to control the three empires until…
+
 
 ### Story
 ![Catacombs2](https://user-images.githubusercontent.com/44169046/157415648-794e862f-0e8e-4fcf-a368-e32f645ec027.PNG)
