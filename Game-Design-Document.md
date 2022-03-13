@@ -292,6 +292,9 @@ All skill names and parameters are provisional.\
 
 #### Sage Skill Tree
 
+All skill names and parameters are provisional.\
+![SageSkillTree drawio](https://user-images.githubusercontent.com/44169046/158081747-c50ffca9-836a-4224-910b-aba3e33e8605.png)
+
 |Name|Uses|Description|Values LVL.1|Values LVL.2|Values LVL.3|Values LVL.4|
 |-|-|-|-|-|-|-|
 |Fotieros<br>(Sacred fire)|3|Deals damage to the first enemy.|*damage +20*|*damage +40*|*damage +60*||
@@ -299,7 +302,6 @@ All skill names and parameters are provisional.\
 |Pneuma<br>(Breath)|2|Deals damage to all enemies in a row.<br> Area of "1w X 6h"|*damage +30*|*damage +50*|*damage +80*||
 |Ekriksi<br>(Blast)|3|Places a fire ball that explodes after a few seconds. Can be pushed by Egeiro.<br>Area of "2w X 2h".|*damage +30<br>duration of 3 sec.*|*damage +45<br>duration of 3 sec.*|*damage +60<br> duration of 3 sec.*||
 |Egeiro<br>(I raise, I project)|3|Pushes enemies from up to two tiles|*2 tiles away*|*3 tiles away*|*4 tiles away<br> Creates a wall for 4 seconds*||
-||||||||
 |Timoria<br>(Punishment)|3|A falling fire area that deals periodic damage every second to all enemies(and the player) standing on it.<br> Area of of "2w X 2h"|*damage +4<br>duration of 6 sec.*|*damage +8<br>duration of 6 sec.*|*damage +10<br>duration of 6 sec.*||
 |Astrapi<br>(Lightening)|2|All enemies in the room get hitted by several lightening that stuns them|*damage +10<br>duration of stun 0.5 sec.<br> 1 every 1.5 sec.<br>3 times*|*damage +14<br>duration of stun 0.5sec.<br>1 every 1.5 sec.<br>3 times*|*damage +16<br>duration of stun 0.5sec.<br>1 every 1.5 sec.<br>4 times*|
 |**Soteria<br>(Salvation)**|1|A projectile that stuns the first hitted enemy. After the stun, it deals damage to the enemy, if the enemy dies, it deals damage to all enemies around it.<br>Area of "3w X 3h"|||*6 sec. of stun<br>damage +100<br>Area damage +50*|*4 sec. of stun<br>damage +100<br>Area damage +70*|
