@@ -79,4 +79,10 @@ We just want a simple UI were you can see and find the resources of the player, 
 
 By taking into consideration the resources and time our project has, our intention is to achieve a great level of detail without overloading the player, in order to do that we will provide the player with an exciting and pleasant play trough with the minimum number of details possible. The few details that will remain will have the purpose of retaining the player inside the magic circle and make the player feel that the level is alive. 
 
-By keeping that statement in mind, we want our player to focus on the game instead of focusing on unnecessary elements that could distract his attention
+By keeping that statement in mind, we want our player to focus on the game instead of focusing on unnecessary elements that could distract his attention.
+
+***
+
+# Color Palette
+
+Our game have dark color Palette, we use a dark brown, dark red, balck and dark grey.
