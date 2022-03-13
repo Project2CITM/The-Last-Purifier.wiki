@@ -1,11 +1,11 @@
 # Black Pearl Games Project: The Purifier
 
 * Logo 
-
+![Team Logo](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/Home/Team_Logo.png)
 ***
 
 # The Last Purifier Synopsis
-The main character is 
+The game tells the story of the last purifier, who finds himself in a world about to be dominated by hell. He must kill Nix in order to bring the peace to the soul world while finding out about his past.
 
 
 ***
