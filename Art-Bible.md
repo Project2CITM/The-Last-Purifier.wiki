@@ -1,4 +1,4 @@
-# _Index_
+# Index
 - 1 - [Technical Guidelines](#Technical-Guidelines)
   - 1.1 - [Exporting](#Exporting)
   - 1.2 - [Tools](#Tools)
