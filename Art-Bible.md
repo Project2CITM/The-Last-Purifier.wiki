@@ -9,7 +9,7 @@
   - 2.4 - [Transition](#Transition)
 - 3 - [UI](#UI)
 - 4 - [Art Style](#Art-Style)
-- 5 - [L.O.D](L.O.D-(Level of Detail))
+- 5 - [L.O.D (Level of Detail)](#L.O.D)
 - 6 - [Color Palette](#Color-Palette)
 
 # Technical Guidelines
@@ -74,7 +74,7 @@ The transitions is a simple fade to black when changing between floors and hub.
 
 ## Menu items & HUD
 
-# L.O.D (Level of Detail)
+# L.O.D
 
 By taking into consideration the resources and time our project has, our intention is to achieve a great level of detail without overloading the player, in order to do that we will provide the player with an exciting and pleasant play trough with the minimum number of details possible. The few details that will remain will have the purpose of retaining the player inside the magic circle and make the player feel that the level is alive. 
 
