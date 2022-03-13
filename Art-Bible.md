@@ -51,7 +51,7 @@ We will use it for the creation of the game map.
 
 ## POV
 
-The camera are in midle of the room and is static.
+The camera is always centered to the player.
 
 ## Perspective
 
@@ -59,11 +59,11 @@ The perspective is a top down where you see the player from the side.
 
 ## Character Position
 
-The character is not centred to the camera.
+The character is centered in the middle of the screen.
 
 ## Transition
 
-The transitions is a simple face to black when you pass to the another room
+The transitions is a simple fade to black when changing between floors and hub.
 
 
 ***
