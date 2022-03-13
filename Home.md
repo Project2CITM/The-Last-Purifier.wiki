@@ -1,5 +1,7 @@
 # Black Pearl Games Project: The Purifier
 
+![LogoImage](https://github.com/Project2CITM/The-last-purifier/blob/main/img/wiki_img/logoGame.png)
+
 ## Team Logo 
 ![Team Logo](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/Home/Team_Logo.png)
 ***
