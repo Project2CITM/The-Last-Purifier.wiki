@@ -64,7 +64,7 @@ Windows 10 32/64bit
 
 ## Code Overview
 
-We have based on this [template](https://github.com/Project2CITM/Proyecto2/wiki/Production-Plan) and made a modification to what works best with our project
+We have based on this [template](https://github.com/raysan5/game_project_template) and made a modification to what works best with our project
 
 ### UML
 We have 4 important classes in the project to make the development process easier and smoother:
