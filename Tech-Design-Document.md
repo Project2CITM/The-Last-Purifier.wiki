@@ -195,8 +195,9 @@ Memory < 500mb
 ### External Libraries
 
 - Box2D
-- Box2D
-- Box2D
+- PugiXml
+- SDL
+- SDL
 
 ***
 
