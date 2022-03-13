@@ -12,7 +12,7 @@
 
 ## Game Description
 
-The Purifier is an action-RPG rogue lite game, set in a mysterious and obscure space, where souls reside after death. This purgatory has an aura of deep darkness surrounding it, and creatures that live within are cursed in different ways. There’s no color around, and the sound of nature is long gone, if ever existed. Distant screams are the only thing that disrupt the eternal silence, followed by the constant sounds of whispers and dragging chains carried by the howling wind. 
+The Last Purifier is an action-RPG rogue lite game, set in a mysterious and obscure space, where souls reside after death. This purgatory has an aura of deep darkness surrounding it, and creatures that live within are cursed in different ways. There’s no color around, and the sound of nature is long gone, if ever existed. Distant screams are the only thing that disrupt the eternal silence, followed by the constant sounds of whispers and dragging chains carried by the howling wind. For more information about the game check the [Game Design Document](https://github.com/Project2CITM/The-last-purifier/wiki/Game-Design-Document)
 
 ## Game References
 
@@ -43,6 +43,7 @@ Hell is full of violence. The sounds of fighting are the usual, and you can’t 
 
 ### Style
 Our music style will reflect the three main Audio Pillars, Ominous Presence, No escape from hell and Violence. Depending on the soundtrack, we will pursue a more intriguing or violent style of music. We’re looking for the feeling of tension and unsettling, and so should the music reflect.
+Music will be the main focus on audio only on boss fights, where there is no ambience sound.
 
 ### Instrumentation
 Our main to-go instrumentation will be wind and string instruments, such as violins or flutes. We’ll be also using drums for the percussion. 
@@ -62,6 +63,9 @@ Most scenes on the game will be placed on hostile, dark and ominous ambient. The
 On the Hub, where our player is the safest, background sounds are still hostile and have a feeling of danger, but are accompanied by the sound of a small civilization, even if this is just a mere walking on the streets, or the sound of coughs of passing-by strangers or the giggles of a probably madden soul.
 
 ### Sound Palette
+
+These are the main SFXs that used in the game. To check all audio effects, click [here](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio)
+
 
 **Player**
 
@@ -84,14 +88,21 @@ On the Hub, where our player is the safest, background sounds are still hostile 
 * Continuous sound that identifies that enemy
 * Hit sound
 
+These are the main SFXs every enemy will have. Special enemies, such as a boss or mini-boss, will have additional SFXs for special abilities.
+
+**UI**
+
+* Hover over option
+* Select/Click on option
+
 ### Dynamic Range
 SFX will be on different layers, depending on its importance and functionality. There will be 3 layers to sort SFX on importance. 
 
-Layer 1 will be for background and ambience sounds. It will have a low volume to prevent the player from mishearing any other important sounds.
+Layer 1 will be for background and ambience sounds. It will have a low volume to prevent the player from mishearing any other important sounds. -28 / -20 dB
 
-Layer 2 will be for any sound non-gameplay related that needs to be heard above the ambience, such as NPCs SFX, or walking sounds.
+Layer 2 will be for any sound non-gameplay related that needs to be heard above the ambience, such as NPCs SFX, or walking sounds. -20 / -12 db
 
-Layer 3 will be for every Gameplay Related SFX, such as attacks, hits and so on.
+Layer 3 will be for every Gameplay Related SFX, such as attacks, hits and so on. -12/ -6 dB
 
 # Technology
 We will be using Audacity and DaVinci Resolve for editing and composing our audio files.
