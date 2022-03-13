@@ -19,7 +19,6 @@
       - [Common Tree](#Common-Tree)
       - [Revenant Skill Tree](#Revenant-Skill-Tree)
       - [Sage Skill Tree](#Sage-Skill-Tree)
-   3. [Inventory](#Inventory)
 8. [Entities](#Entities)
    1. [Enemies](#Enemies)
       - [Minions](#Minions)
@@ -133,11 +132,11 @@ He was suddenly much faster and could teleport from one place to another. With t
 ## Controls
 ### Keyboard
 
-![Keyboard](https://user-images.githubusercontent.com/44169046/158080598-e39a6891-f759-4174-9256-bbfa853586e3.png)
+![Keyboard](https://user-images.githubusercontent.com/44169046/158081134-1235c864-6631-4ee4-837a-6efe1bc14753.png)
 
 ### Controller
 
-![Controller](https://user-images.githubusercontent.com/44169046/158080594-23b5b9dc-a872-4d0e-af1c-ee6f4415faea.png)
+![Controller](https://user-images.githubusercontent.com/44169046/158081141-2d12f12e-c28c-4b76-bab6-9f07c0b28b49.png)
 
 ## Front-end of the game
 
@@ -297,8 +296,6 @@ All skill names and parameters are provisional.\
 |Astrapi<br>(Lightening)|2|All enemies in the room get hitted by several lightening that stuns them|*damage +10<br>duration of stun 0.5 sec.<br> 1 every 1.5 sec.<br>3 times*|*damage +14<br>duration of stun 0.5sec.<br>1 every 1.5 sec.<br>3 times*|*damage +16<br>duration of stun 0.5sec.<br>1 every 1.5 sec.<br>4 times*|
 |**Soteria<br>(Salvation)**|1|A projectile that stuns the first hitted enemy. After the stun, it deals damage to the enemy, if the enemy dies, it deals damage to all enemies around it.<br>Area of "3w X 3h"|||*6 sec. of stun<br>damage +100<br>Area damage +50*|*4 sec. of stun<br>damage +100<br>Area damage +70*|
 |**Psyche<br>(Soul)**|1|Dashes backwards leaving the soul behind. All atacks are now casted from the player and the soul.|||*duration of 4 sec.*|*duration of 6 sec.*|
-
-#### Inventory
 
 ## Entities
 
@@ -463,7 +460,6 @@ This boss is the guardian of the Seal rooms and only appears in this rooms. Defe
 ![Corrputed](https://user-images.githubusercontent.com/44169046/158012192-bb82b718-04a1-43a2-938c-eb12ecfd95e7.png)\
 _Corrupted Purifier concept art_
 
-**Description**\
 
 
 #### Run Bosses
@@ -490,6 +486,5 @@ _Raven concept art_
 
 ## Maps
 
-### Hub Map
+The map consists of 3 floors generated procedurally. Once the player enters one floor the game generates a maze of attached rooms.
 
-### Map Generation
