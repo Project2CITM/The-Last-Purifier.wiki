@@ -71,7 +71,7 @@ The transitions is a simple fade to black when changing between floors and hub.
 # UI
 We just want a simple UI were you can see and find the resources of the player, those of that run, like the HP or abilities, or the external ones, the souls to unlock the multiple abilities.
 
-[UI](https://github.com/Project2CITM/The-last-purifier/wiki/GUI-Document#UI-in-game)
+[UI](https://github.com/Project2CITM/The-last-purifier/wiki/GUI-Document)
 
 ***
 
