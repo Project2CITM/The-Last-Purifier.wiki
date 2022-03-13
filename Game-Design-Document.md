@@ -110,7 +110,7 @@ After hours of non-stop fighting, he remembered his past and how bad he had been
 In that moment a power never felt before surged from the depths of his being.
 He was suddenly much faster and could teleport from one place to another. With this inner roar he managed to pierce Nix's heart and finally end the suffering he had imposed on the world.
 
-###Character List
+### Character List
 
 Gardel: Leader of the Purifiers
 Nyx: King of Hell
