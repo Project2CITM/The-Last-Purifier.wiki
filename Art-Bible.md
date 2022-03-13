@@ -11,6 +11,7 @@
 - 4 - [Art Style](#Art-Style)
 - 5 - [L.O.D (Level of Detail)](#L.O.D)
 - 6 - [Color Palette](#Color-Palette)
+- 7 - [Map](#Map)
 
 # Technical Guidelines
 
@@ -95,3 +96,8 @@ By keeping that statement in mind, we want our player to focus on the game inste
 # Color Palette
 
 Our game have dark color Palette, we use a dark brown, dark red, black and dark grey.
+
+***
+
+# Map
+The map art is still in progress, as it generates procedurally during the game. The room designs will be designed and drawn during the development.
