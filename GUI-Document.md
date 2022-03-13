@@ -34,7 +34,7 @@ This menu consists of 4 main buttons, 1 link to own website, the title of the ga
 This button comes into the hub of the game.
 
 ### Settings
-This button displays a menu where you can adjust the music and fx volume, or you can just decide if you want to play in full screen.
+This button displays a menu where you can adjust the music and fx volume with a slide, or you can just decide if you want to play in full screen with a check box.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/Setting.png)
 
@@ -54,11 +54,11 @@ This button opens the website of this game.
 ***
 
 # UI in game
-This HUD has 3 main things, in the upper left corner you find the hp of the player, in the upper right corner you can see a part of the map of the level, in the lower center you have the abilities you can use.
+This HUD has 3 main things, in the upper left corner you find the hp bar of the player and the souls that player owns, in the upper right corner you can see a part of the map of the level, in the lower center you have the abilities you can use, when you don't have any ability you see a blanck space, when you get a card in that space you can see the abiity, if you use this ability, the space it is blank again.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/HUD.png)
 
-If you press tab, you display the full map.
+If you press tab, you display the full map in middle of the screen, but you can play and see all, the map is transparent.
 
 ***
 
@@ -72,13 +72,13 @@ If you press esc when you are playing you're gonna pause the game and display th
 This button closes the pause menu and runs the game.
 
 ### Settings
-This button displays a menu where you can adjust the music and fx volume, or you can just decide if you want to play in full screen.
+This button displays a menu where you can adjust the music and fx volume with a slider, or you can just decide if you want to play in full screen with a check box.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/Setting_IG.png)
 
 
 ### Controls
-This button displays a menu where you can see the controls with keyboard and mouse or gamepad to play the game
+This button displays a menu where you can see the controls with keyboard and mouse or gamepad to play the game.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/controls1.png)
 
@@ -94,7 +94,7 @@ This button just closes the game.
 ***
 
 # Abilities
-In this menu you can find the multiple abilities and his upgrades that you can get in return for som resources
+In this menu you can find the multiple abilities and his upgrades that you can get in return for som resources, the game shows you a text with the price and 2 buttons, one to accept and another to cancel.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/abilities.png)
 
@@ -102,7 +102,7 @@ In this menu you can find the multiple abilities and his upgrades that you can g
 ***
 
 # Missions
-In this menu you will be able to read the missions you have and their rewards.
+In this menu you will be able to read the missions you have and their rewards.When you click a ability that you can unlock.
 
 ![image](https://github.com/Project2CITM/Proyecto2/blob/main/img/wiki_img/UI/misions.png)
 
