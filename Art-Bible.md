@@ -9,7 +9,7 @@
   - 2.4 - [Transition](#Transition)
 - 3 - [UI](#UI)
 - 4 - [Art Style](#Art-Style)
-- 5 - [L.O.D](#L.O.D)
+- 5 - [L.O.D](L.O.D-(Level of Detail))
 - 6 - [Color Palette](#Color-Palette)
 
 # Technical Guidelines
