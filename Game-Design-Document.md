@@ -3,6 +3,7 @@
 1. [Story Overview](#Story-Overview)
    1. [Context](#Context)
    2. [Story](#Story)
+   3. [Script](#Script)
 2. [Game Pillars](#game-pillars)
 3. [Features](#Features)
 4. [Camera](#Camera)
