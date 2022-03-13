@@ -1,4 +1,4 @@
-# _Index_
+# Index
 - 1 - [Work flow](#Work-flow)
 - 2 - [Main menu](#Main-menu)
   - 2.1 - [Play](#Play)
