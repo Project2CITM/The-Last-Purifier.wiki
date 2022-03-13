@@ -26,13 +26,19 @@ Here are our main audio references from other commercial games:
 
 # Audio Pillars
 
+<p align=justify>
 To describe our main Audio Pillars, we'll be using a short phrase followed by a descriptive paragraph. This is meant to be a guideline for every sound propose during development. Every audio inside the game should evoke one of these pillars, or all of them, to be considered adequate.
+</p>
 
 ### **Ominous Presence**
+<p align=justify>
 The corridors are dark and unknown dangers can arrive from any corner. Cursed souls and creatures lurk you, and the only notice you have of them is the constant feeling of eyes looking at you. 
+</p>
 
 ### **No escape from hell**
+<p align=justify>
 You will find wandering souls as yourself during your journey, but not all of them will be as sane as you, nor as friendly. Madness and despair are the main emotions you perceive from those around you.
+</p>
 
 ### **Violence**
 Hell is full of violence. The sounds of fighting are the usual, and you can’t escape them, even when you are on the safest of havens.
@@ -42,25 +48,33 @@ Hell is full of violence. The sounds of fighting are the usual, and you can’t 
 ## [Music](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/Music)
 
 ### Style
+<p align=justify>
 Our music style will reflect the three main Audio Pillars, Ominous Presence, No escape from hell and Violence. Depending on the soundtrack, we will pursue a more intriguing or violent style of music. We’re looking for the feeling of tension and unsettling, and so should the music reflect.
 Music will be the main focus on audio only on boss fights, where there is no ambience sound.
+</p>
 
 ### Instrumentation
 Our main to-go instrumentation will be wind and string instruments, such as violins or flutes. We’ll be also using drums for the percussion. 
 
 ### Recording
+<p align=justify>
 All music will be created using digital tools or will be acquired through free copyrighted soundtracks. We have no intention of recording real instruments for the time being.
+</p>
 
 ### Dynamic range
+<p align=justify>
 In order to reflect our main Audio Pillars, we’ll apply different volumes on our music depending on the current scenario the player is in. When we are on exploration, without any sort of combat, music volume will fade with the ambience SFX. Once we get in combat with normal enemies, volume will rise the necessary amount to create an ambience of action. Finally, when fighting a boss, music will be the main component of the sound experience, looking to embrace the moment of challenge at it’s fullest.
-
+</p>
 
 ## [SFX](https://github.com/Project2CITM/The-last-purifier/tree/main/Game/Assets/Audio/SFX)
 
 ### Ambience
+<p align=justify>
 Most scenes on the game will be placed on hostile, dark and ominous ambient. The background sound on these main areas will be of howling wind carrying a variety of unsettling sounds, such as whispers and wails.
-
+</p>
+<p align=justify>
 On the Hub, where our player is the safest, background sounds are still hostile and have a feeling of danger, but are accompanied by the sound of a small civilization, even if this is just a mere walking on the streets, or the sound of coughs of passing-by strangers or the giggles of a probably madden soul.
+</p>
 
 ### Sound Palette
 
