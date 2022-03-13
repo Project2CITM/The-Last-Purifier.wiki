@@ -3,7 +3,6 @@
 1. [Story Overview](#Story-Overview)
    1. [Context](#Context)
    2. [Story](#Story)
-   3. [Script](#Script)
 2. [Game Pillars](#game-pillars)
 3. [Features](#Features)
 4. [Camera](#Camera)
@@ -109,85 +108,6 @@ The door seemed locked but after an intense search he found a button that allowe
 After hours of non-stop fighting, he remembered his past and how bad he had been because of a person who wanted to have the power of everything, his parents.
 In that moment a power never felt before surged from the depths of his being.
 He was suddenly much faster and could teleport from one place to another. With this inner roar he managed to pierce Nix's heart and finally end the suffering he had imposed on the world.
-
-### Script
-The script is not translated
-
-Te despiertas tirado en el suelo y no recuerdas nada, todo tiene un aspecto tétrico, mucha humedad y goteras por todos lados. A lo lejos ves a una persona con túnica llamándote. Te acercas y te empieza a hablar:
-	-Persona con túnica: No se que haces aquí pero vuelve rápido a la aldea, aquí corres peligro.
-	-Tu:...
-	-Persona con túnica: Espera! Antes de irte toma este guante**, le vas a dar mejor uso que yo en este momento. Corre!
-
-Cojes el guante** y sales corriendo hacia una zona iluminada que ves a lo lejos y que crees que es la aldea de la que hablaba ese señor.(El camino hacia la aldea es una línea recta, puede ser una cueva o estar dentro de un edificio, pero tiene que ser diferente a la aldea para dar una sensación de tranquilidad cuando estés dentro de la aldea y así poder diferenciarlo de la zona exterior o peligrosa)(no tienes que tardar más de 3-5s en llegar, solo te ayuda a entender el movimiento)
-Una vez llegas a la puerta, hay un señor que te pregunta:
-	-Guardian de la puerta: Quien eres y qué haces fuera de la aldea sin un protector.
-	-Guardián de la puerta: Intenta no volver a salir sin protección, queda poco para que llegue el gran día y debemos ser las máximas personas posibles.
-Entras por la puerta y otra persona con túnica te para y te pregunta:
-	-Persona con túnica 2: ¿Que haces con un guante de purificador?
-	-Jugador: Encontré a un señor con túnica y me cedió el guante. Parecía que estaba en serios apuros.
-	-Persona con túnica 2: Llevas un guante** de purificador, con él puedes usar magia arcana.
- Estos guantes** fueron forjados en el cielo hace siglos y posteriormente traídos aquí por angeles. 
-Los guantes han (sido portados/llevados por  /  estado en posesión de)  purificadores durante milenios con la intención de terminar con la expansión del infierno en el mundo de las almas.
-Estar en posesión de uno otorga un poder sobrenatural y conlleva una gran 
-responsabilidad.
--Jugador: Co.. Como… Como qué el mundo de las animas. Eso significa que estoy muerto?!
--Persona con túnica 2: Así es. Y por algún motivo que no entiendo, has aparecido en las cercanías de nuestro pueblo. 
-Hay una leyenda que cuenta que un día llegará un salvador y traerá la paz a este mundo de guerra y caos. Pero no es más que una vieja leyenda chico…
-Hace mucho que dejamos de creer en ella. Solo unos pocos siguen creyendo. Acompáñame y te enseñaré a usar el guante que llevas puesto.
-
-Le sigues y vais a una zona abierta de la aldea con unos maniquíes con forma de demonios. 
-	-Persona con túnica 2: Bienvenido al campo de entrenamiento, aquí podrás aprender a usar el guante.
-Hay 2 tipos de purificadores, los xxxxx(mele) y los xxxxx(range). Si escoges ser xxxx(mele) se te otorgará una XXX(arma melé), es una arma ligera y con mucho daño, que junto a tu guante conseguirás una letal combinación.En cambio, si escoges ser xxxx(range), se te otorgará una xxx(arma a distancia),es una arma pesada pero muy poderosa a larga distancia. Combinalo bien con el guante para que nunca se te acerca un enemigo y poder salir vivo del terreno.
-*Sales de la conversación*
-
-Te sale un pequeño pop up que te indica con que tecla hacer un ataque básico.
-Cuando pulsas la tecla del ataque básico, el primer pop up desaparece y te aparece otro que te indique que tienes que matar a uno de los maniquíes.
-Una vez lo matas, ese pop up desaparece y se te acerca la persona con túnica 2:
-	-Persona con túnica 2: Te preguntarás cómo usar el anillo.
-Cada vez que mates a un demonio, el anillo va a recoger su alma y vas a poder usar un hechizo arcano. Cada demonio puede darte un hechizo diferente según el castigo divino que ha recibido. Una vez consumas el hechizo**, no podrás usarlo más y el anillo guardará su alma.
-Una vez acumules cierta cantidad de almas, las podrás usar para mejorar tu anillo, las cuales te permitirán recoger almas con hechizos diferentes, cada vez más poderosos. Una vez consumas las almas no habrá vuelta atrás.
-*Termina la conversación*
-*Se te abre un pop up con una misión. Tienes que matar a los diferentes maniquíes para completarla. Puedes recibir una pequeña primera recompensa para enseñar al jugador que puede recibir ciertas mejoras en caso de hacer misiones*
-Recibes 4 habilidades y te sale un pop up con las 4 teclas de las habilidades.
-Una vez consumes una habilidad, te desaparece y al matar al enemigo con esa habilidad ves como se te vuelve a rellenar. 
-Una vez completada la misión y recibes la recompensa, se deja al jugador libre por primera vez. 
-Se le pueden señalizar las diferentes zonas de la villa con pequeños iconos en el minimapa. 
-La primera vez que haga algo(ej: ir a la zona donde se mejore el gadget), se le hace hacer un pequeño tutorial para que aprenda las cosas básicas de donde esté.
-
-Una vez el jugador termine de dar vueltas y se disponga a ir hacia la zona donde se empieza la run, un npc le parará y le explicará los peligros que conlleva entrar ahí.
-
--Persona con túnica 3: Espera! Si cruzas esta puerta te expondrás a los peligros del infierno exterior. Siempre que quieras puedes volver aquí gastando x almas. El guante que llevas en el brazo lleva incorporado un detector de pulsaciones. En caso de que sean muy bajas y estés a punto de morir consumirá una gran cantidad de almas para volver a la aldea. Buena suerte purificador, confiamos en ti. 
-
-A partir de este punto, el jugador puede jugar de forma libre hasta encontrarse con diferentes npc’s en diferentes salas especiales. Estos npc’s ayudarán al jugador a entender su historia, de donde viene y para qué está aquí.
-
-Zona del primer Boss de habitación. Este npc solo va a salir la primera vez y servirá para explicar al jugador que se va a encontrar en esa sala a partir de ahora.Esta sala contiene el sello para usar el teleport hacia la base. Para poder usarlo primero deberás matar al boss. De esta forma durante la run vas a poder volver cuando quieras a la villa gastando una cierta cantidad de almas. Con esto conseguimos un pico de alerta en el jugador y hacemos que suba un poco la curva de dificultad. Con eso conseguimos que el jugador aprenda a manejarse en peleas en solitario y contra enemigos mas fuertes. En caso de cederle el sello de teleport sin ningún motivo disminuimos mucho la dificultad del juego.
--Purificador herido: ¡Cuidado! Al otro lado de esta puerta hay un guardián del sello. Es un enemigo solitario con una fuerza sobrenatural. Si consigues matarlo liberarás la habitación para poder usar el teleport tranquilamente.
-
-Zona del boss de planta 1. Hay diferentes cadáveres de purificadores y mucha sangre. En este caso no va a haber ningún npc que te indique peligro. En caso de que el jugador esté atento va a ponerse en tensión al ver toda la sangre y todos los cadáveres. Esto mismo va a hacer que el jugador se ponga en tensión y alerta. Este va a ser el boss que proteja la bajada al segundo piso. Va a ser el mas difícil hasta el momento y tendrá las stats muy subidas en comparacion a los demas. 
-La primera vez que aparezca el boss, va a decir *Frase 1: Chico chico chico… Te merecías algo mejor que ese final, pero no por eso te permitiré pasar por aquí.
-Cuando muera dirá otra frase. *Frase 2: Tuu.. Tuuuuu… Pensaba que la profecía nunca se haría realidad pero veo que estaba equivocado….
-
-
-Frases de diferentes NPC’s de la villa.
-Frase 1: Aun sueño con el dia en el que llegará el salvador y haga de este sitio un mundo mejor.
-Frase 2. Solo unos pocos locos creen aún que llegará un angel que salve este sitio de las almas malditas.
-Frase 3: ¡Que ganas que llegue el gran día! Segun la profecia, será el dia en el que llegue nuestro salvador.
-Frase 4: Sueño con ella todas las noches… Recuerdo su sonrisa la última vez que salió por la puerta de casa. Sigo esperando que vuelva algún día.(Aquí se puede dar una misión secundaria donde se le encargue al jugador encontrar a la mujer. Una vez el jugador se la encuentre en la run, la mujer estará medio muerta y le dará una carta al jugador diciendole: Escribi esto pensando en cuánto le quería y en lo mucho que me duele no poder volverle a ver. Por Favor dale esta carta a x por mi. Gracias chic… 
-Posteriormente, el jugador devolverá la carta al NPC y este dirá: N.. no puede ser. Como voy a poder pasar toda una vida sin su compañía, sin sus abrazos, sin su sonrisa… Ui, perdon chico… Gracias por traerme la carta, toma este guante, contiene algunas almas dentro que podrás usar. *Termina la mision y se le otorga al jugador x cantidad de almas) 
-Frase 5: Ellos solo quieren morir en paz…
-Frase 6: Es ver esa puerta y vuelven todos esos recuerdos de batallas pasadas…
-Frase 7: Nadie ha llegado aun al tercer piso. Me pregunto que habrá ahí.
-
-
-
-
-
-
-
-Frases del jugador al interactuar con ciertos objetos.
-Una inscripción en la pared del centro de la villa que pone (Todos tenemos un pasado diferente, pero todos tenemos un mismo objetivo final…) Frase 1:¿ Porque no soy capaz de recordar de donde vengo?
-Una foto borrosa(es una familia feliz pero no se logra a ver en pantalla(mucho trabajo de arte))La foto está situada en la pared exterior de una casa cerca de la entrada a la run. Frase 2: No entiendo porque me entran ganas de llorar al ver fotos de familias felices…
-Un espejo colocado en la zona de escoger clase. Frase 3: Me pregunto qué serán estas marcas en los brazos. Parecen cortes pero no se si tendrá relación con mi pasado.
 
 
 
