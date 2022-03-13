@@ -113,7 +113,7 @@ He was suddenly much faster and could teleport from one place to another. With t
 
  Gardel: Leader of the Purifiers
 
- Nyx: King of Hell
+ Nix: King of Hell
 
  Helios: King of the sky
 
@@ -133,11 +133,11 @@ He was suddenly much faster and could teleport from one place to another. With t
 ## Controls
 ### Keyboard
 
-![Keyboard](https://user-images.githubusercontent.com/44169046/158056680-0cec0330-9bf0-4f6a-9343-324eb5bff201.png)
+![Keyboard](https://user-images.githubusercontent.com/44169046/158080598-e39a6891-f759-4174-9256-bbfa853586e3.png)
 
 ### Controller
 
-![Controller](https://user-images.githubusercontent.com/44169046/158056678-bb336fac-e549-4999-aa29-08f110327ccf.png)
+![Controller](https://user-images.githubusercontent.com/44169046/158080594-23b5b9dc-a872-4d0e-af1c-ee6f4415faea.png)
 
 ## Front-end of the game
 
