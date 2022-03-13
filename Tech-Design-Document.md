@@ -86,13 +86,53 @@ We have 4 important classes in the project to make the development process easie
 ```c
 #define: UPPERCASE
 
+class PascalCase{};
+
 int camelCase;
 
 //comments simple introduction
 void PascalCase(){};
 ```
 ### Class convention
-It manages itself, taking into account OOP thinking.
+All class will manage itself, taking into account OOP thinking.
+
+In this project, when you create a script in Visual Studio, it should have a structure like the following:
+```c
+#ifndef __EXAMPLE_CLASS_H__
+#define __EXAMPLE_CLASS_H__
+
+//You can create structures, enums or macros related to this class.
+
+struct ExampleStruct{};
+
+enum ExampleEnum{};
+
+#define EXAMPLE_MACRO 10
+
+class Example
+{
+   // Separate variable with functions to have more visualization
+public:
+   int publicVar = 5;
+protected:
+   int protectedVar = 4;
+private:
+   // IMPORTANT: Always initialize the variable value to avoid possible errors
+   int* privateVar = nullptr;
+
+public:
+   // The less the better
+   void PublicFunc(); 
+protected:
+   // If it will only be called by the children of this class, declare it as a protected
+   void ProtectedFunc();
+private:
+   // If the situation allows, the function must always be private.
+   void PrivateFunc();
+};
+
+#endif
+```
 
 ### Function convention
 The function must include the minimum necessary to achieve the objective.
