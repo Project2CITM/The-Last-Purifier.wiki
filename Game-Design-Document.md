@@ -38,12 +38,7 @@
       - [Run Boss](#Run-Boss)
         - [Eosphoros](#Eosphoros)
         - [Raven](#Raven)
-   2. [Friendly Folk](#Friendly-Folk)
-9. [Map Drops and Materials](#Drops-and-materials)
-   1. [Types of drops](#Types-of-drops)
-10. [Maps](#Maps)
-   1. [Hub Map](#Hub-Map)
-   2. [Map Generation](#Map-Generation)
+9. [Maps](#Maps)
 
 ***
 
@@ -474,15 +469,6 @@ Once the player is in a fight with a mini-boss, the health of the boss is displa
 #### Raven
 ![Raven](https://user-images.githubusercontent.com/44169046/158012800-4b5ed6ee-1005-41fc-8c9b-740affe84aad.png)\
 _Raven concept art_
-
-### Friendly Folk
-|name|location|dialogue|
-|-|-|-|
-|NPC_01|HUB_Church|
-
-## Map Drops and Materials
-
-### Types of drops
 
 ## Maps
 
