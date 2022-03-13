@@ -4,7 +4,7 @@
 
 ***
 
-## Synopsis of The Purifier
+# Synopsis of The Purifier
 
 
 ***
