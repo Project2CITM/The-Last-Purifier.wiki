@@ -113,9 +113,13 @@ He was suddenly much faster and could teleport from one place to another. With t
 ### Character List
 
  Gardel: Leader of the Purifiers
+
  Nyx: King of Hell
+
  Helios: King of the sky
+
  The Ultimate Purifier: The Player
+
  Different NPC's
 
 ## Game Pillars
