@@ -208,3 +208,5 @@ Estimated development date:
  - Alpha (_17/04/2022 -> 15/05/2022_)  
 
  - Gold (_15/05/2022 -> 9/06/2022_)  
+
+You can get more information at [Production Plan](https://github.com/Project2CITM/Proyecto2/wiki/Production-Plan/_edit)
