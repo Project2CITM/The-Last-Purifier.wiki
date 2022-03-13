@@ -85,4 +85,4 @@ By keeping that statement in mind, we want our player to focus on the game inste
 
 # Color Palette
 
-Our game have dark color Palette, we use a dark brown, dark red, balck and dark grey.
+Our game have dark color Palette, we use a dark brown, dark red, black and dark grey.
