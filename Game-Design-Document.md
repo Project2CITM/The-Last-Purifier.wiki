@@ -268,8 +268,8 @@ The skill tree is divided into sections that are only accessible if the previous
 #### Common Tree
 
 The following upgrade tree is applied to both classes.\
-![CommonSkillTree drawio](https://user-images.githubusercontent.com/44169046/157501754-c6433591-8221-458f-b9d0-5fb2c5f22712.png)\
-[Click this link for a better view of the image](https://user-images.githubusercontent.com/44169046/157501754-c6433591-8221-458f-b9d0-5fb2c5f22712.png)
+![CommonSkillTree drawio](https://user-images.githubusercontent.com/44169046/162728166-0a0fca8c-6818-4903-8075-a5233eced586.png)\
+[Click this link for a better view of the image](https://user-images.githubusercontent.com/44169046/162728166-0a0fca8c-6818-4903-8075-a5233eced586.png)
 
 #### Revenant Skill Tree
 
